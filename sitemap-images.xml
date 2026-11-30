@@ -1,27 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-    <url>
-        <loc>https://oluwoledove.github.io/</loc>
-        <image:image>
-            <image:loc>https://oluwoledove.github.io/img/Fash.jpg</image:loc>
-            <image:title>Oluwole Fasakin, Solutions Architect</image:title>
-            <image:caption>Portrait of Oluwole Fasakin, Solutions Architect in Port Harcourt, Nigeria.</image:caption>
-        </image:image>
-        <image:image>
-            <image:loc>https://oluwoledove.github.io/img/formsaly.png</image:loc>
-            <image:title>Formsaly</image:title>
-            <image:caption>Voice-powered form and plan creation for lead generation.</image:caption>
-        </image:image>
-        <image:image>
-            <image:loc>https://oluwoledove.github.io/img/solacepointe.png</image:loc>
-            <image:title>My Solace Pointe</image:title>
-            <image:caption>Telepsychiatry and mental health care serving patients in Indiana.</image:caption>
-        </image:image>
-        <image:image>
-            <image:loc>https://oluwoledove.github.io/img/witslens.png</image:loc>
-            <image:title>Witslens</image:title>
-            <image:caption>Browser games and a school arcade platform.</image:caption>
-        </image:image>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://oluwoledove.github.io/</loc>
+    <image:image><image:loc>https://oluwoledove.github.io/img/Fash.jpg</image:loc></image:image>
+    <image:image><image:loc>https://oluwoledove.github.io/img/fash1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://oluwoledove.github.io/img/Fash2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://oluwoledove.github.io/img/formsaly.png</image:loc></image:image>
+    <image:image><image:loc>https://oluwoledove.github.io/img/solacepointe.png</image:loc></image:image>
+    <image:image><image:loc>https://oluwoledove.github.io/img/witslens.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://oluwoledove.github.io/techcurious.html</loc>
+    <image:image><image:loc>https://oluwoledove.github.io/img/techcurious.png</image:loc></image:image>
+  </url>
 </urlset>

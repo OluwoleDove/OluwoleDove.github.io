@@ -127,6 +127,7 @@ document.addEventListener('DOMContentLoaded', function () {
         var secondRow = firstRow.cloneNode(true);
         secondRow.classList.add('rev');
         secondRow.setAttribute('aria-hidden', 'true');
+        secondRow.setAttribute('inert', '');
         secondRow.removeAttribute('data-in');
         firstRow.parentNode.appendChild(secondRow);
     }

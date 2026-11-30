@@ -30,14 +30,14 @@
 
     <!-- Image for the search engine (favicon) -->
     <Image width="16" height="16" type="image/x-icon">https://oluwoledove.github.io/img/favicon.ico</Image>
-    <Image width="64" height="64" type="image/png">https://oluwoledove.github.io/img/Fash.jpg</Image>
+    <Image width="64" height="64" type="image/jpeg">https://oluwoledove.github.io/img/Fash.jpg</Image>
 
     <!-- Input encoding -->
     <InputEncoding>UTF-8</InputEncoding>
     <OutputEncoding>UTF-8</OutputEncoding>
 
     <!-- Language -->
-    <Language>en-US</Language>
+    <Language>en-NG</Language>
 
     <!-- Syndication right (open for anyone to use) -->
     <SyndicationRight>open</SyndicationRight>

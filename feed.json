@@ -1,12 +1,12 @@
 {
     "version": "https://jsonfeed.org/version/1.1",
-    "title": "Oluwole Fasakin - Solutions Architect",
+    "title": "Oluwole Fasakin - Software Engineer & Solutions Architect",
     "home_page_url": "https://oluwoledove.github.io/",
     "feed_url": "https://oluwoledove.github.io/feed.json",
-    "description": "Projects by Oluwole Fasakin, a Solutions Architect building RBAC systems for everyday business operations and deploying them on the cloud.",
+    "description": "Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building reliable software for teams worldwide.",
     "icon": "https://oluwoledove.github.io/img/Fash.jpg",
     "favicon": "https://oluwoledove.github.io/img/favicon.ico",
-    "language": "en-US",
+    "language": "en-NG",
     "authors": [
         {
             "name": "Oluwole Fasakin",
@@ -96,9 +96,9 @@
             "id": "https://doi.org/10.1186/s42522-024-00108-6",
             "url": "https://doi.org/10.1186/s42522-024-00108-6",
             "external_url": "https://doi.org/10.1186/s42522-024-00108-6",
-            "title": "One Health Approach for Rabies Prevention in Nigeria",
-            "content_html": "<p>Contributed to research on holistic application of the One Health approach in the prevention and control of rabies in Nigeria. One Health Outlook, 2024.</p>",
-            "summary": "Research contribution on rabies prevention using One Health approach.",
+            "title": "One Health Approach to Zoonotic and Tropical Diseases",
+            "content_html": "<p>Research contribution on the One Health approach to preventing and controlling zoonotic and tropical diseases in Africa. One Health Outlook, 2024.</p>",
+            "summary": "Research contribution on zoonotic and tropical disease prevention using the One Health approach.",
             "date_published": "2024-02-20T00:00:00Z",
             "authors": [
                 {

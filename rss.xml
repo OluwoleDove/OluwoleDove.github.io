@@ -6,11 +6,11 @@
      xmlns:media="http://search.yahoo.com/mrss/">
 
     <channel>
-        <title>Oluwole Fasakin - Solutions Architect</title>
+        <title>Oluwole Fasakin - Software Engineer &amp; Solutions Architect</title>
         <link>https://oluwoledove.github.io/</link>
-        <description>Projects by Oluwole Fasakin, a Solutions Architect building RBAC systems for everyday business operations and deploying them on the cloud.</description>
+        <description>Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building reliable software for teams worldwide.</description>
         <language>en-NG</language>
-        <lastBuildDate>Sun, 04 Oct 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
         <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
         <ttl>1440</ttl>
         <atom:link href="https://oluwoledove.github.io/rss.xml" rel="self" type="application/rss+xml"/>
@@ -19,7 +19,7 @@
             <title>Oluwole Fasakin</title>
             <link>https://oluwoledove.github.io/</link>
             <width>144</width>
-            <height>144</height>
+            <height>138</height>
         </image>
         <managingEditor>oluwolefasakin007@gmail.com (Oluwole Fasakin)</managingEditor>
         <webMaster>oluwolefasakin007@gmail.com (Oluwole Fasakin)</webMaster>
@@ -44,7 +44,7 @@
             <category>portfolio</category>
             <category>brands</category>
             <category>client work</category>
-            <media:content url="https://oluwoledove.github.io/img/Fash.jpg" medium="image" type="image/png" width="400" height="400"/>
+            <media:content url="https://oluwoledove.github.io/img/Fash.jpg" medium="image" type="image/jpeg" width="826" height="790"/>
         </item>
 
         <item>
@@ -92,12 +92,12 @@
         </item>
 
         <item>
-            <title>Research Publication: Rabies Prevention in Nigeria</title>
+            <title>Research Publication: One Health Approach to Zoonotic and Tropical Diseases</title>
             <link>https://doi.org/10.1186/s42522-024-00108-6</link>
             <guid isPermaLink="false">doi:10.1186/s42522-024-00108-6</guid>
             <pubDate>Tue, 20 Feb 2024 00:00:00 GMT</pubDate>
             <dc:creator>Oluwole Fasakin</dc:creator>
-            <description>Contributed to research on holistic application of the One Health approach in the prevention and control of rabies in Nigeria. One Health Outlook, 2024.</description>
+            <description>Research contribution on the One Health approach to preventing and controlling zoonotic and tropical diseases in Africa. One Health Outlook, 2024.</description>
             <category>research</category>
             <category>publication</category>
             <category>One Health</category>

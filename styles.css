@@ -1899,7 +1899,7 @@ html.deck-ready, .deck-ready body { height: 100%; overflow: hidden; scroll-behav
 .approach-visual img, .contact-photo img { width: 100%; max-width: 340px; border-radius: 12px; object-fit: cover; }
 .contact-layout { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 4rem; align-items: center; }
 .contact-photo img { border-radius: 12px 140px 12px 12px; margin-left: auto; }
-.contact-links { display: flex; gap: 2rem; margin-top: 2rem; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 2rem; margin-top: 2rem; }
 .contact-links a { color: var(--text-medium); font-weight: 500; transition: color 0.3s; }
 .contact-links a:hover { color: var(--primary-accent); }
 .project-note { margin-top: 2rem; color: var(--text-medium); max-width: 60ch; }
@@ -1908,7 +1908,7 @@ html.deck-ready, .deck-ready body { height: 100%; overflow: hidden; scroll-behav
 .theme-toggle-btn { width: 2rem; height: 2rem; padding: 0; border-radius: 50%; border: 1px solid var(--border-color);
     background: var(--bg-color); box-shadow: inset 0.8rem 0 0 var(--text-white); cursor: pointer; transition: transform 0.5s ease; }
 .theme-toggle-btn:hover { transform: rotate(180deg); }
-.mobile-nav-toggle { font: 500 0.9rem inherit; font-family: inherit; color: var(--text-white); background: none; border: 0; cursor: pointer; }
+.mobile-nav-toggle { font-family: inherit; font-size: 1rem; font-weight: 500; color: var(--text-white); background: none; border: 0; cursor: pointer; }
 .count { position: fixed; z-index: 900; left: 1.5rem; bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem); font-size: 0.8rem; color: var(--text-medium); }
 .count b { color: var(--text-white); font-weight: 500; }
 

@@ -9,7 +9,11 @@
       "inLanguage": "en",
       "publisher": {
         "@id": "https://oluwoledove.github.io/#person"
-      }
+      },
+      "alternateName": [
+        "Fash",
+        "Oluwole Dove"
+      ]
     },
     {
       "@type": "ProfilePage",
@@ -24,7 +28,18 @@
         "@id": "https://oluwoledove.github.io/#website"
       },
       "inLanguage": "en",
-      "description": "Portfolio of Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria."
+      "description": "Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building reliable software for teams worldwide.",
+      "primaryImageOfPage": {
+        "@id": "https://oluwoledove.github.io/#portrait"
+      },
+      "hasPart": [
+        {
+          "@id": "https://oluwoledove.github.io/#selected-work"
+        },
+        {
+          "@id": "https://oluwoledove.github.io/#research"
+        }
+      ]
     },
     {
       "@type": "Person",
@@ -37,7 +52,9 @@
       "jobTitle": "Senior Software Engineer and Solutions Architect",
       "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria, with ten years building reliable business software for teams worldwide.",
       "url": "https://oluwoledove.github.io/",
-      "image": "https://oluwoledove.github.io/img/Fash.jpg",
+      "image": {
+        "@id": "https://oluwoledove.github.io/#portrait"
+      },
       "email": "mailto:oluwolefasakin007@gmail.com",
       "address": {
         "@type": "PostalAddress",
@@ -71,7 +88,10 @@
         "PostgreSQL",
         "AWS",
         "Google Cloud"
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://oluwoledove.github.io/#profile"
+      }
     },
     {
       "@type": "ItemList",
@@ -95,6 +115,72 @@
           "position": 3,
           "name": "Witslens",
           "url": "https://witslens.com/"
+        }
+      ],
+      "url": "https://oluwoledove.github.io/#projects"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://oluwoledove.github.io/#portrait",
+      "url": "https://oluwoledove.github.io/img/Fash.jpg",
+      "contentUrl": "https://oluwoledove.github.io/img/Fash.jpg",
+      "width": 826,
+      "height": 790,
+      "caption": "Oluwole Fasakin (Fash), senior software engineer and solutions architect"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.52872/001c.122439",
+      "url": "https://doi.org/10.52872/001c.122439",
+      "headline": "COVID-19 and cholera co-infection and comorbidity in Africa and Asia: a systematic review and meta-analysis",
+      "contributor": {
+        "@id": "https://oluwoledove.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1186/s42522-024-00108-6",
+      "url": "https://doi.org/10.1186/s42522-024-00108-6",
+      "headline": "Holistic application of the one health approach in the prevention and control of zoonotic diseases and tropical diseases in the wake of climate change and COVID-19 pandemic in Africa",
+      "contributor": {
+        "@id": "https://oluwoledove.github.io/#person"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.3389/fcdhc.2026.1749421",
+      "url": "https://doi.org/10.3389/fcdhc.2026.1749421",
+      "headline": "Malnutrition and type 2 diabetes mellitus across diverse global populations: a systematic review of observational evidence",
+      "contributor": {
+        "@id": "https://oluwoledove.github.io/#person"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://oluwoledove.github.io/#research",
+      "name": "Research contributions",
+      "url": "https://oluwoledove.github.io/#thought-leadership",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://doi.org/10.52872/001c.122439"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://doi.org/10.1186/s42522-024-00108-6"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://doi.org/10.3389/fcdhc.2026.1749421"
+          }
         }
       ]
     }
