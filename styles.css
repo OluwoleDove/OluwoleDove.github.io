@@ -1954,3 +1954,265 @@ body.light-mode .navbar {
         margin: 1rem 0 0;
     }
 }
+
+/* ============================================
+   19. DECK: one screen at a time
+   Each slide waits off screen on its own side, then covers the one before it.
+   ============================================ */
+html, body { height: 100%; overflow: hidden; scroll-behavior: auto; }
+.deck { position: fixed; inset: 0; overflow: hidden; }
+.slide {
+    --from: translateX(100%);
+    position: absolute; inset: 0;
+    display: flex; align-items: center;
+    padding: 100px 0 3.5rem;
+    overflow-y: auto; overflow-x: hidden;
+    background-color: var(--bg-color);
+    transform: var(--from);
+    transition: transform 1s cubic-bezier(0.77, 0, 0.18, 1), opacity 1s cubic-bezier(0.77, 0, 0.18, 1), visibility 0s 1s;
+}
+.slide > .container { width: 100%; }
+.slide[data-enter="right"] { --from: translateX(100%); }
+.slide[data-enter="left"] { --from: translateX(-100%); }
+.slide[data-enter="top"] { --from: translateY(-100%); }
+.slide[data-enter="bottom"] { --from: translateY(100%); }
+.slide#hero { --from: none; min-height: 0; padding-top: 100px; }
+.slide.is-active { transform: none; z-index: 2; visibility: visible; transition-delay: 0s; }
+.slide.is-past { transform: scale(0.94); opacity: 0; z-index: 1; visibility: visible; transition-delay: 0s, 0s, 1s; }
+.slide[inert] { visibility: hidden; }
+.slide .section-title { margin-bottom: 2.5rem; }
+
+[data-in] { opacity: 0; transform: translateY(1.5rem); transition: opacity 0.8s ease, transform 0.8s var(--ease-out-quint); }
+.is-active [data-in] { opacity: 1; transform: none; transition-delay: calc(0.45s + var(--i, 0) * 0.12s); }
+
+/* Hero portrait: Fash.jpg replaces the small round headshot */
+.hero-right { transform: none; }
+.hero-right:hover { transform: none; }
+.hero-headshot { width: 100%; max-width: 280px; height: auto; aspect-ratio: 4 / 5; border-radius: 140px 140px 12px 12px; object-position: 50% 20%; }
+.hero-right:hover .hero-headshot { transform: none; }
+
+/* About and contact photos */
+.approach-visual img, .contact-photo img { width: 100%; max-width: 340px; border-radius: 12px; object-fit: cover; }
+.contact-layout { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 4rem; align-items: center; }
+.contact-photo img { border-radius: 12px 140px 12px 12px; margin-left: auto; }
+.contact-links { display: flex; gap: 2rem; margin-top: 2rem; }
+.contact-links a { color: var(--text-medium); font-weight: 500; transition: color 0.3s; }
+.contact-links a:hover { color: var(--primary-accent); }
+.project-note { margin-top: 2rem; color: var(--text-medium); max-width: 60ch; }
+
+/* Chrome that replaced the icon font */
+.theme-toggle-btn { width: 2rem; height: 2rem; padding: 0; border-radius: 50%; border: 1px solid var(--border-color);
+    background: linear-gradient(90deg, var(--text-white) 50%, transparent 50%); cursor: pointer; transition: transform 0.5s ease; }
+.theme-toggle-btn:hover { transform: rotate(180deg); }
+.mobile-nav-toggle { font: 500 0.9rem inherit; font-family: inherit; color: var(--text-white); background: none; border: 0; cursor: pointer; }
+.count { position: fixed; z-index: 900; left: 1.5rem; bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem); font-size: 0.8rem; color: var(--text-medium); }
+.count b { color: var(--text-white); font-weight: 500; }
+
+@media (max-width: 992px) {
+    .slide { align-items: flex-start; }
+    .contact-layout { grid-template-columns: 1fr; gap: 2rem; }
+    .contact-photo img { margin: 0; max-width: 220px; }
+    .hero-headshot { max-width: 200px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .slide, [data-in] { transition-duration: 0.01s !important; transition-delay: 0s !important; }
+}
+
+/* Deck fixes: one theme across every slide, safe centring, true photo proportions */
+body .deck section#about,
+body .deck section#thought-leadership {
+    --primary-accent: inherit; --primary-dark: inherit; --secondary-dark: inherit;
+    --text-light: inherit; --text-medium: inherit; --text-white: inherit; --border-color: inherit;
+}
+body .deck > section.slide { background-color: var(--bg-color) !important; padding: 100px 0 3.5rem !important; align-items: initial; }
+.slide > .container { margin: auto; max-width: 1200px; }
+#about.slide .container { max-width: 1200px; text-align: left; }
+#about.slide .about-intro { margin-left: 0; margin-bottom: 2rem; }
+#contact.slide p { margin-inline: 0; }
+.approach-visual img, .contact-photo img { height: auto; aspect-ratio: 1 / 1.05; }
+.contact-layout { text-align: left; }
+.contact-layout .cta-group { justify-content: flex-start; }
+.brand-logo-card .placeholder-logo { border-style: solid; font-size: 1rem; color: var(--text-light); width: 150px; height: 60px; }
+@media (max-width: 992px) { body .deck > section.slide { padding-top: 90px !important; } .slide > .container { margin: 0 auto; } }
+
+/* ============================================
+   20. DECK FIXES: undo per section theme overrides so every slide shares one theme
+   ============================================ */
+.deck > .slide { background-color: var(--bg-color) !important; padding: 100px 0 3.5rem !important; align-items: flex-start; overflow-x: hidden; }
+.deck > .slide > .container { margin: auto; }
+.deck #about .container { max-width: 1200px; text-align: left; }
+.deck #about .about-intro { margin: 0 0 2rem; }
+.deck #contact p { margin-inline: 0; }
+.contact-layout { text-align: left; }
+.approach-visual img, .contact-photo img { height: auto; }
+
+/* ============================================
+   21. GITHUB TRACKER: drawn natively from the real calendar, cell by cell
+   ============================================ */
+.gh-layout { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 4rem; align-items: center; }
+.gh-copy h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
+.gh-total { display: flex; flex-direction: column; margin: 1.5rem 0; }
+.gh-total b { font-size: clamp(3.5rem, 8vw, 6.5rem); line-height: 1; font-weight: 800; letter-spacing: -0.05em; color: var(--primary-accent); }
+.gh-total span { color: var(--text-medium); font-size: 0.95rem; }
+.gh-board { background: var(--secondary-dark); border: 1px solid var(--border-color); border-radius: 15px; padding: 1.5rem; box-shadow: var(--shadow-card); }
+.gh-months, .gh-grid { display: grid; grid-auto-flow: column; gap: 3px; }
+.gh-months { grid-auto-columns: 1fr; font-size: 0.7rem; color: var(--text-medium); margin-bottom: 0.5rem; height: 1rem; }
+.gh-months span { grid-row: 1; white-space: nowrap; }
+.gh-grid { grid-template-rows: repeat(7, 1fr); grid-auto-columns: 1fr; }
+.gh-cell { aspect-ratio: 1; border-radius: 3px; background: var(--border-color); cursor: crosshair;
+    opacity: 0; transform: scale(0.3);
+    transition: opacity 0.4s ease, transform 0.5s var(--ease-out-quint), outline-color 0.2s; transition-delay: 0s; }
+.gh-cell[data-l="1"] { background: color-mix(in srgb, var(--primary-accent) 30%, var(--border-color)); }
+.gh-cell[data-l="2"] { background: color-mix(in srgb, var(--primary-accent) 55%, var(--border-color)); }
+.gh-cell[data-l="3"] { background: color-mix(in srgb, var(--primary-accent) 80%, var(--border-color)); }
+.gh-cell[data-l="4"] { background: var(--primary-accent); }
+.is-active .gh-cell { opacity: 1; transform: none; transition-delay: calc(0.7s + var(--c) * 16ms + var(--r) * 20ms); }
+.gh-cell:hover { outline: 2px solid var(--text-white); outline-offset: 1px; }
+.gh-tip { margin-top: 1rem; font-size: 0.85rem; color: var(--text-medium); min-height: 1.4em; }
+
+/* ============================================
+   22. PUBLICATIONS: every detail kept, the year becomes the visual anchor
+   ============================================ */
+.research-item-new { position: relative; overflow: hidden; }
+.research-item-new::before { content: attr(data-year); position: absolute; right: 1rem; top: 0.2rem; font-size: clamp(3.5rem, 8vw, 6rem);
+    font-weight: 800; letter-spacing: -0.06em; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--border-color);
+    pointer-events: none; transition: -webkit-text-stroke-color 0.4s, transform 0.6s var(--ease-out-quint); }
+.research-item-new:hover::before { -webkit-text-stroke-color: var(--primary-accent); transform: translateX(-0.5rem); }
+.research-item-new > * { position: relative; max-width: calc(100% - 7rem); }
+
+/* ============================================
+   23. BRANDS: placeholder boxes become wordmarks
+   ============================================ */
+.brand-logo-card .placeholder-logo { width: auto; height: auto; border: 0; white-space: nowrap; font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+    font-weight: 800; letter-spacing: -0.05em; color: var(--text-medium); opacity: 0.75; transition: color 0.3s, opacity 0.3s, transform 0.4s var(--ease-out-quint); }
+.brand-logo-card a:hover .placeholder-logo { color: var(--primary-accent); opacity: 1; transform: scale(1.06); }
+
+@media (max-width: 992px) { .gh-layout { grid-template-columns: 1fr; gap: 2rem; } .research-item-new > * { max-width: 100%; } .research-item-new::before { opacity: 0.5; } }
+@media (max-width: 600px) { .gh-board { padding: 1rem; overflow-x: auto; } .gh-grid, .gh-months { min-width: 560px; } }
+
+/* Restore the refined section palette that the original about and research sections overrode */
+body .deck section#about, body .deck section#thought-leadership {
+    --bg-color: #171c24;
+    --primary-dark: #1c232d;
+    --secondary-dark: #222b37;
+    --text-light: #c6cfda;
+    --text-medium: #99a7b8;
+    --text-white: #f3f6fb;
+    --border-color: rgba(178, 195, 215, 0.14);
+    --primary-accent: #79aaff;
+    --tag-bg: #252f3c;
+    --tag-border: #354252;
+    --tag-text: #d5deea;
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.16);
+    --shadow-card-hover: 0 18px 36px rgba(0, 0, 0, 0.26);
+}
+body.light-mode .deck section#about, body.light-mode .deck section#thought-leadership {
+    --bg-color: #f7f9fc;
+    --primary-dark: #ffffff;
+    --secondary-dark: #f0f4f8;
+    --text-light: #465468;
+    --text-medium: #68778a;
+    --text-white: #172335;
+    --border-color: #e0e6ee;
+    --primary-accent: #1769d2;
+    --tag-bg: #f0f4f8;
+    --tag-border: #dce4ed;
+    --tag-text: #34445a;
+    --shadow-card: 0 8px 24px rgba(26, 43, 66, 0.06);
+    --shadow-card-hover: 0 18px 36px rgba(26, 43, 66, 0.12);
+}
+
+/* Publications: compact enough to sit on one screen, years clear of the titles */
+.deck #thought-leadership .section-title { margin-bottom: 1.5rem; }
+.deck #thought-leadership .research-item-new { padding-block: 1rem; }
+.research-item-new::before { font-size: clamp(3rem, 6vw, 4.5rem); }
+.research-item-new > * { max-width: calc(100% - 11rem); }
+
+/* Brands: two rows moving in opposite directions, the second in outline */
+.brand-logo-card .placeholder-logo { font-size: 1.5rem; }
+.logo-carousel-container.rev { margin-top: 1rem; }
+.rev .logo-carousel-track { animation-direction: reverse; animation-duration: 38s; }
+.rev .placeholder-logo { color: transparent !important; -webkit-text-stroke: 1px var(--text-medium); }
+.rev a:hover .placeholder-logo { -webkit-text-stroke-color: var(--primary-accent); }
+.gh-layout { grid-template-columns: 0.7fr 1.3fr; }
+
+/* ============================================
+   24. SUBLIME PASS
+   ============================================ */
+
+/* Progress line under the navbar */
+.progress { position: fixed; top: 80px; left: 0; right: 0; height: 2px; z-index: 999; pointer-events: none; }
+.progress i { display: block; height: 100%; width: 0; background: var(--primary-accent); transition: width 1s cubic-bezier(0.77, 0, 0.18, 1); }
+
+/* The leaving slide drifts against the direction of the one covering it */
+.slide.is-past { transform: translate(var(--exit-x, 0), var(--exit-y, 0)) scale(0.96); }
+
+/* Hero: spotlight follows the pointer, name assembles, portrait tilts */
+.slide#hero::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(560px circle at var(--mx, 72%) var(--my, 40%), rgba(0, 122, 255, 0.17), transparent 62%); }
+.slide#hero > .container { position: relative; }
+.char-word { display: inline-block; white-space: nowrap; }
+.char { display: inline-block; opacity: 0; transform: translateY(0.45em) rotate(4deg);
+    transition: opacity 0.7s ease, transform 0.9s var(--ease-out-quint); transition-delay: 0s; }
+.is-active .char { opacity: 1; transform: none; transition-delay: calc(0.5s + var(--k) * 38ms); }
+.hero-headshot, .hero-right:hover .hero-headshot {
+    transform: perspective(900px) rotateY(var(--tx, 0deg)) rotateX(var(--ty, 0deg));
+    transition: transform 0.25s ease-out, box-shadow 0.4s ease; }
+
+/* About: the decade sits behind the portrait */
+.approach-visual { position: relative; display: flex; justify-content: center; }
+.approach-visual img { position: relative; z-index: 1; }
+.approach-visual::before { content: "10"; position: absolute; z-index: 0; right: -1rem; bottom: -4.5rem;
+    font-size: clamp(9rem, 17vw, 15rem); font-weight: 800; line-height: 1; letter-spacing: -0.09em;
+    color: transparent; -webkit-text-stroke: 1px var(--primary-accent); opacity: 0.6; pointer-events: none; }
+.approach-visual::after { content: "years in production"; position: absolute; z-index: 2; right: 0; bottom: -4.6rem;
+    font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-medium); }
+
+/* Brands: large wordmarks, faded edges, pause on hover */
+.logo-carousel-container { -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
+.logo-carousel-track { width: max-content; animation: marquee 34s linear infinite; }
+.rev .logo-carousel-track { animation-name: marquee; animation-direction: reverse; animation-duration: 44s; }
+.logo-carousel-container:hover .logo-carousel-track { animation-play-state: paused; }
+.brand-logo-card { width: auto; height: auto; padding: 1.1rem 3.2rem; }
+.brand-logo-card .placeholder-logo { font-size: clamp(2rem, 4.2vw, 3.6rem); opacity: 0.9; color: var(--text-white); }
+.rev .placeholder-logo { -webkit-text-stroke-width: 1.5px; -webkit-text-stroke-color: var(--text-medium); }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* GitHub: full width board, stats row computed from the data */
+.gh-layout { display: block; }
+.gh-head { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.gh-head h2 { margin: 0; }
+.gh-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.gh-stats div { border-top: 1px solid var(--border-color); padding-top: 0.9rem; }
+.gh-stats dt { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-medium); }
+.gh-stats dd { font-size: clamp(2rem, 4.2vw, 3.4rem); font-weight: 800; letter-spacing: -0.05em; line-height: 1.1; color: var(--text-white); }
+.gh-stats div:first-child dd { color: var(--primary-accent); }
+.gh-grid { gap: 4px; }
+.gh-months { gap: 4px; }
+.gh-cell { border-radius: 4px; }
+
+/* Contact clock */
+.clock { margin-top: 1.5rem; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-medium); }
+.clock span { color: var(--text-white); font-variant-numeric: tabular-nums; }
+
+@media (max-width: 992px) {
+    .gh-stats { grid-template-columns: 1fr 1fr; }
+    .approach-visual::before { right: 0; bottom: -3rem; }
+    .approach-visual::after { bottom: -3.2rem; }
+    .approach-visual { margin-bottom: 3rem; }
+}
+@media (prefers-reduced-motion: reduce) { .char, .progress i, .logo-carousel-track { transition-duration: 0.01s !important; animation: none !important; } .char { opacity: 1; transform: none; } }
+
+/* The decade steps out from behind the portrait so it reads */
+.approach-visual::before { left: 50%; right: auto; margin-left: 8.5rem; bottom: -3.5rem; }
+.approach-visual::after { left: 50%; right: auto; margin-left: 8.8rem; bottom: -3.8rem; }
+@media (max-width: 992px) {
+    .approach-visual::before { margin-left: 4rem; font-size: 8rem; bottom: -2.5rem; }
+    .approach-visual::after { margin-left: 4.2rem; bottom: -2.9rem; }
+}
+
+.approach-visual::before { margin-left: 10.8rem; }
+.approach-visual::after { margin-left: 11rem; }
+.mobile-nav-toggle { font-family: inherit; font-size: 1rem; font-weight: 500; }
+@media (max-width: 992px) { .count { display: none; } .approach-visual::before { margin-left: 4rem; } }

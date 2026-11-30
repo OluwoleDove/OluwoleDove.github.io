@@ -15,7 +15,7 @@
         <ttl>1440</ttl>
         <atom:link href="https://oluwoledove.github.io/rss.xml" rel="self" type="application/rss+xml"/>
         <image>
-            <url>https://oluwoledove.github.io/img/fash_wit.png</url>
+            <url>https://oluwoledove.github.io/img/Fash.jpg</url>
             <title>Oluwole Fasakin</title>
             <link>https://oluwoledove.github.io/</link>
             <width>144</width>
@@ -44,7 +44,7 @@
             <category>portfolio</category>
             <category>brands</category>
             <category>client work</category>
-            <media:content url="https://oluwoledove.github.io/img/fash_wit.png" medium="image" type="image/png" width="400" height="400"/>
+            <media:content url="https://oluwoledove.github.io/img/Fash.jpg" medium="image" type="image/png" width="400" height="400"/>
         </item>
 
         <item>

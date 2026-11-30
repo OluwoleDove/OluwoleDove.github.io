@@ -1,391 +1,118 @@
 {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://oluwoledove.github.io/#website",
+      "url": "https://oluwoledove.github.io/",
+      "name": "Oluwole Fasakin",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://oluwoledove.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://oluwoledove.github.io/#profile",
+      "url": "https://oluwoledove.github.io/",
+      "name": "Oluwole Fasakin, Senior Software Engineer and Solutions Architect",
+      "dateModified": "2026-11-30",
+      "mainEntity": {
+        "@id": "https://oluwoledove.github.io/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://oluwoledove.github.io/#person",
+      "name": "Oluwole Fasakin",
+      "alternateName": [
+        "Fash",
+        "Oluwole Dove"
+      ],
+      "jobTitle": "Senior Software Engineer and Solutions Architect",
+      "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building production systems for logistics, member operations, contracts and games, with scoped access, consistent state and planned recovery.",
+      "url": "https://oluwoledove.github.io/",
+      "image": "https://oluwoledove.github.io/img/Fash.jpg",
+      "email": "mailto:oluwolefasakin007@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Port Harcourt",
+        "addressRegion": "Rivers",
+        "addressCountry": "NG"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Federal University of Technology, Akure",
+        "sameAs": "https://www.futa.edu.ng/"
+      },
+      "founder": {
+        "@type": "Organization",
+        "name": "Formsaly",
+        "url": "https://formsaly.bizhash.com/"
+      },
+      "award": "Bronze Winner, CHARM Africa Engage 2024 Hackathon",
+      "sameAs": [
+        "https://www.linkedin.com/in/oluwole-fasakin-b05098b0/",
+        "https://github.com/OluwoleDove",
+        "https://twitter.com/oaf_sage"
+      ],
+      "knowsAbout": [
+        "Software architecture",
+        "Solutions architecture",
+        "Role based access control",
+        "Transactional integrity",
+        "Idempotent APIs",
+        "Background job processing",
+        "Cloud deployment",
+        "Logistics software",
+        "Next.js",
+        "TypeScript",
+        "MySQL",
+        "PostgreSQL",
+        "AWS",
+        "Google Cloud"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Selected work",
+      "itemListElement": [
         {
-            "@type": "WebSite",
-            "@id": "https://oluwoledove.github.io/#website",
-            "url": "https://oluwoledove.github.io/",
-            "name": "Oluwole Fasakin Portfolio",
-            "description": "Portfolio of RBAC systems for everyday business operations, deployed on the cloud, by Oluwole Fasakin in Nigeria.",
-            "publisher": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "inLanguage": "en",
-            "copyrightYear": 2026,
-            "copyrightHolder": {
-                "@id": "https://oluwoledove.github.io/#person"
-            }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Formsaly, voice first forms and plans"
         },
         {
-            "@type": "Person",
-            "@id": "https://oluwoledove.github.io/#person",
-            "name": "Oluwole Fasakin",
-            "givenName": "Oluwole",
-            "familyName": "Fasakin",
-            "url": "https://oluwoledove.github.io/",
-            "image": {
-                "@type": "ImageObject",
-                "url": "https://oluwoledove.github.io/img/fash_wit.png",
-                "width": 400,
-                "height": 400,
-                "caption": "Oluwole Fasakin - Solutions Architect"
-            },
-            "description": "Solutions Architect based in Port Harcourt, Nigeria, building role-based access control (RBAC) systems for everyday business operations and deploying them on the cloud.",
-            "jobTitle": "Solutions Architect",
-            "worksFor": [
-                {
-                    "@type": "Organization",
-                    "name": "Smooth Apply AI",
-                    "description": "AI-powered job application platform"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "IBM",
-                    "sameAs": "https://www.ibm.com",
-                    "description": "Enterprise technology consulting"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "LSTG",
-                    "description": "Digital transformation initiative"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "PHC CivcX",
-                    "description": "Civic technology solutions"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "T.Valton",
-                    "description": "Brand growth strategy"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "EPC",
-                    "description": "Engineering and project consulting"
-                }
-            ],
-            "alumniOf": {
-                "@type": "CollegeOrUniversity",
-                "name": "The Federal University of Technology, Akure",
-                "sameAs": "https://www.futa.edu.ng/",
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Akure",
-                    "addressRegion": "Ondo",
-                    "addressCountry": "Nigeria"
-                }
-            },
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Port Harcourt",
-                "addressRegion": "Rivers",
-                "addressCountry": "Nigeria"
-            },
-            "email": "mailto:oluwolefasakin007@gmail.com",
-            "contactPoint": {
-                "@type": "ContactPoint",
-                "contactType": "project inquiries",
-                "email": "oluwolefasakin007@gmail.com"
-            },
-            "sameAs": [
-                "https://www.linkedin.com/in/oluwole-fasakin-b05098b0/",
-                "https://github.com/OluwoleDove",
-                "https://twitter.com/oaf_sage",
-                "https://www.instagram.com/4dtechcurious/"
-            ],
-            "knowsAbout": [
-                "Application Architecture",
-                "Solutions Architecture",
-                "Software Architecture",
-                "Cloud Engineering",
-                "Data Products",
-                "Data Engineering",
-                "Python",
-                "React",
-                "Next.js",
-                "Node.js",
-                "PHP",
-                "JavaScript",
-                "AWS",
-                "AWS Amplify",
-                "Vercel",
-                "Render",
-                "Power BI",
-                "Tableau",
-                "Docker",
-                "MongoDB",
-                "MySQL",
-                "PostgreSQL",
-                "Agile/Scrum",
-                "Product Management",
-                "ETL",
-                "Data Visualization",
-                "RESTful APIs",
-                "CI/CD",
-                "Cloud Architecture"
-            ],
-            "knowsLanguage": [
-                {
-                    "@type": "Language",
-                    "name": "English",
-                    "alternateName": "en",
-                    "proficiencyLevel": "Native"
-                },
-                {
-                    "@type": "Language",
-                    "name": "Spanish",
-                    "alternateName": "es",
-                    "proficiencyLevel": "Proficient"
-                }
-            ],
-            "hasCredential": [
-                {
-                    "@type": "EducationalOccupationalCredential",
-                    "name": "B.Eng., Electrical & Electronics Engineering",
-                    "credentialCategory": "degree",
-                    "educationalLevel": "Bachelor's Degree",
-                    "dateCreated": "2012",
-                    "recognizedBy": {
-                        "@type": "CollegeOrUniversity",
-                        "name": "The Federal University of Technology, Akure"
-                    }
-                },
-                {
-                    "@type": "EducationalOccupationalCredential",
-                    "name": "Google UI/UX Certificate",
-                    "credentialCategory": "certificate",
-                    "recognizedBy": {
-                        "@type": "Organization",
-                        "name": "Google",
-                        "sameAs": "https://www.google.com"
-                    }
-                },
-                {
-                    "@type": "EducationalOccupationalCredential",
-                    "name": "Diploma in Project Management",
-                    "credentialCategory": "diploma",
-                    "dateCreated": "2016",
-                    "recognizedBy": {
-                        "@type": "Organization",
-                        "name": "Alison"
-                    }
-                }
-            ],
-            "award": [
-                "Bronze Winner - CHARM Africa Engage 2024 Hackathon (Team AFRANET)"
-            ],
-            "hasOccupation": {
-                "@type": "Occupation",
-                "name": "Solutions Architect",
-                "occupationLocation": {
-                    "@type": "Country",
-                    "name": "Worldwide"
-                },
-                "skills": "Python, React, Next.js, AWS, Data Engineering, Product Management"
-            }
+          "@type": "ListItem",
+          "position": 2,
+          "name": "My Solace Pointe, telepsychiatry platform"
         },
         {
-            "@type": "ProfilePage",
-            "@id": "https://oluwoledove.github.io/#profilepage",
-            "url": "https://oluwoledove.github.io/",
-            "name": "Oluwole Fasakin - Solutions Architect",
-            "isPartOf": {
-                "@id": "https://oluwoledove.github.io/#website"
-            },
-            "about": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "mainEntity": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "datePublished": "2024-01-01",
-            "dateModified": "2026-10-04",
-            "inLanguage": "en"
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Witslens, game and school arcade platform"
         },
         {
-            "@type": "ItemList",
-            "@id": "https://oluwoledove.github.io/#brands",
-            "name": "Brands Scaled by Oluwole Fasakin",
-            "description": "Major brands and organizations where Oluwole Fasakin has driven growth and digital transformation",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Smooth Apply AI",
-                    "description": "AI-powered job application platform"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "LSTG",
-                    "description": "Digital transformation initiative"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "IBM",
-                    "description": "Enterprise technology consulting"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 4,
-                    "name": "PHC CivcX",
-                    "description": "Civic technology solutions"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 5,
-                    "name": "T.Valton",
-                    "description": "Brand growth strategy"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 6,
-                    "name": "EPC",
-                    "description": "Engineering and project consulting"
-                }
-            ]
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Scimik, transportation operations"
         },
         {
-            "@type": "ItemList",
-            "@id": "https://oluwoledove.github.io/#projects",
-            "name": "Selected software and technology projects",
-            "description": "Selected software, cloud, and digital product projects by Oluwole Fasakin.",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "item": {
-                        "@type": "WebApplication",
-                        "name": "Formsaly",
-                        "url": "https://formsaly.bizhash.com/",
-                        "description": "Voice-powered form and plan creation for lead generation."
-                    }
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "item": {
-                        "@type": "WebSite",
-                        "name": "My Solace Pointe",
-                        "url": "https://mysolacepointe.com/",
-                        "description": "Evidence-based telepsychiatry, medication management, and psychotherapy serving Indiana."
-                    }
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "item": {
-                        "@type": "WebSite",
-                        "name": "Bizhash",
-                        "description": "Digital business tools for simplifying operations."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Chepperd360, member operations"
         },
         {
-            "@type": "Service",
-            "@id": "https://oluwoledove.github.io/#services",
-            "name": "Solutions Architecture and Software Engineering",
-            "provider": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "serviceType": [
-                "Solutions Architecture",
-                "Software Architecture",
-                "Cloud Engineering",
-                "Data Engineering"
-            ],
-            "areaServed": {
-                "@type": "Place",
-                "name": "Worldwide"
-            },
-            "description": "Project-based architecture and engineering for teams building scalable software systems, cloud platforms, and data products. Contact Oluwole to discuss a project."
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Witslens, game and school arcade"
         },
         {
-            "@type": "ScholarlyArticle",
-            "@id": "https://doi.org/10.52872/001c.122439",
-            "headline": "COVID-19 and cholera co-infection and comorbidity in Africa and Asia: a systematic review and meta-analysis",
-            "author": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "publisher": {
-                "@type": "Organization",
-                "name": "Journal of Global Health Economics and Policy"
-            },
-            "datePublished": "2024",
-            "url": "https://doi.org/10.52872/001c.122439"
-        },
-        {
-            "@type": "ScholarlyArticle",
-            "@id": "https://doi.org/10.1186/s42522-024-00108-6",
-            "headline": "Holistic application of the one health approach in the prevention and control of rabies in Nigeria: a systematic review",
-            "author": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "publisher": {
-                "@type": "Organization",
-                "name": "One Health Outlook"
-            },
-            "datePublished": "2024",
-            "url": "https://doi.org/10.1186/s42522-024-00108-6"
-        },
-        {
-            "@type": "ScholarlyArticle",
-            "@id": "https://doi.org/10.3389/fcdhc.2026.1749421",
-            "headline": "Malnutrition and type 2 diabetes mellitus across diverse global populations: a systematic review of observational evidence",
-            "author": {
-                "@id": "https://oluwoledove.github.io/#person"
-            },
-            "publisher": {
-                "@type": "Organization",
-                "name": "Frontiers in Clinical Diabetes and Healthcare"
-            },
-            "datePublished": "2026",
-            "url": "https://doi.org/10.3389/fcdhc.2026.1749421"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://oluwoledove.github.io/#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://oluwoledove.github.io/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "About",
-                    "item": "https://oluwoledove.github.io/#about"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 3,
-                    "name": "Expertise",
-                    "item": "https://oluwoledove.github.io/#expertise"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 4,
-                    "name": "Projects",
-                    "item": "https://oluwoledove.github.io/#projects"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 5,
-                    "name": "Brands",
-                    "item": "https://oluwoledove.github.io/#brand-strategy"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 6,
-                    "name": "Contact",
-                    "item": "https://oluwoledove.github.io/#contact"
-                }
-            ]
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Borderless Workforce, contract workflows"
         }
-    ]
+      ]
+    }
+  ]
 }
