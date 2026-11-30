@@ -7,8 +7,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
     <!-- Primary Meta Tags -->
-    <title>Oluwole Fasakin (Fash) | Senior Software Engineer and Solutions Architect, Port Harcourt, Nigeria</title>
-    <meta name="description" content="Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building production systems for logistics, member operations, contracts and games, with scoped access, consistent state and planned recovery.">
+    <title>Oluwole Fasakin (Fash) | Software Engineer &amp; Solutions Architect</title>
+    <meta name="description" content="Meet Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building reliable software for teams worldwide.">
     <meta name="author" content="Oluwole Fasakin">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
@@ -66,8 +66,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- DNS Prefetch -->
     <!-- External Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Favicon -->
     <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon.ico">
@@ -76,7 +75,7 @@
 
     <!-- External Stylesheet -->
     <link rel="preload" as="image" href="img/Fash.jpg">
-<link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css">
 
     <!-- JSON-LD Structured Data for SEO -->
     <script type="application/ld+json">
@@ -101,7 +100,12 @@
       "dateModified": "2026-11-30",
       "mainEntity": {
         "@id": "https://oluwoledove.github.io/#person"
-      }
+      },
+      "isPartOf": {
+        "@id": "https://oluwoledove.github.io/#website"
+      },
+      "inLanguage": "en",
+      "description": "Portfolio of Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria."
     },
     {
       "@type": "Person",
@@ -112,7 +116,7 @@
         "Oluwole Dove"
       ],
       "jobTitle": "Senior Software Engineer and Solutions Architect",
-      "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building production systems for logistics, member operations, contracts and games, with scoped access, consistent state and planned recovery.",
+      "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria, with ten years building reliable business software for teams worldwide.",
       "url": "https://oluwoledove.github.io/",
       "image": "https://oluwoledove.github.io/img/Fash.jpg",
       "email": "mailto:oluwolefasakin007@gmail.com",
@@ -126,11 +130,6 @@
         "@type": "CollegeOrUniversity",
         "name": "Federal University of Technology, Akure",
         "sameAs": "https://www.futa.edu.ng/"
-      },
-      "founder": {
-        "@type": "Organization",
-        "name": "Formsaly",
-        "url": "https://formsaly.bizhash.com/"
       },
       "award": "Bronze Winner, CHARM Africa Engage 2024 Hackathon",
       "sameAs": [
@@ -157,42 +156,26 @@
     },
     {
       "@type": "ItemList",
-      "name": "Selected work",
+      "@id": "https://oluwoledove.github.io/#selected-work",
+      "name": "Selected software projects",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Formsaly, voice first forms and plans"
+          "name": "Formsaly",
+          "url": "https://formsaly.bizhash.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "My Solace Pointe, telepsychiatry platform"
+          "name": "My Solace Pointe",
+          "url": "https://mysolacepointe.com/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Witslens, game and school arcade platform"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Scimik, transportation operations"
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "name": "Chepperd360, member operations"
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "name": "Witslens, game and school arcade"
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "name": "Borderless Workforce, contract workflows"
+          "name": "Witslens",
+          "url": "https://witslens.com/"
         }
       ]
     }
@@ -201,9 +184,9 @@
 </script>
 </head>
 <body>
-<header class="navbar"><div class="nav-container"><a href="#hero" class="nav-brand">OF</a>
-<button class="mobile-nav-toggle" aria-label="Toggle navigation" type="button">Menu</button>
-<ul class="nav-menu"><li><a href="#about" class="nav-link">About</a></li><li><a href="#projects" class="nav-link">Work</a></li><li><a href="#github" class="nav-link">GitHub</a></li><li><a href="#brand-strategy" class="nav-link">Brands</a></li><li><a href="#thought-leadership" class="nav-link">Research</a></li><li><a href="#education-awards" class="nav-link">Education</a></li><li><a href="#contact" class="nav-link">Contact</a></li><li><button class="theme-toggle-btn" id="theme-toggle" aria-label="Switch light or dark theme" type="button"></button></li></ul></div></header>
+<header class="navbar"><nav class="nav-container" aria-label="Main navigation"><a href="#hero" class="nav-brand" aria-label="Oluwole Fasakin, home">OF</a>
+<button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu" type="button">Menu</button>
+<ul class="nav-menu" id="nav-menu"><li><a href="#about" class="nav-link">About</a></li><li><a href="#projects" class="nav-link">Work</a></li><li><a href="#github" class="nav-link">GitHub</a></li><li><a href="#brand-strategy" class="nav-link">Teams</a></li><li><a href="#thought-leadership" class="nav-link">Research</a></li><li><a href="#education-awards" class="nav-link">Education</a></li><li><a href="#contact" class="nav-link">Contact</a></li><li><button class="theme-toggle-btn" id="theme-toggle" aria-label="Switch light or dark theme" type="button"></button></li></ul></nav></header>
 <div class="progress" aria-hidden="true"><i id="bar"></i></div>
 <noscript><style>.deck{position:static;overflow:visible}.slide{position:relative;transform:none!important;opacity:1!important;visibility:visible!important}[data-in]{opacity:1!important;transform:none!important}.count{display:none}</style></noscript>
 <p class="count" aria-hidden="true"><b id="now">01</b> / <span id="total">06</span></p>
@@ -211,25 +194,24 @@
 <section id="hero" class="slide" data-label="Home">
  <div class="container"><div class="hero-layout">
   <div class="hero-left">
-   <p class="hero-tagline" data-in style="--i:0">Senior Software Engineer &middot; Solutions Architect</p>
-   <h1 class="hero-main-title" data-in style="--i:1">Oluwole Fasakin</h1>
-   <p class="hero-description" data-in style="--i:2">Ten years building the systems businesses run on. Software where access is scoped, state stays consistent, and failure is planned for. Based in Port Harcourt, working with teams anywhere.</p>
+   <p class="hero-intro" data-in style="--i:0">Hello, I&rsquo;m Fash.</p>
+   <h1 class="hero-main-title" data-in style="--i:1"><span>Oluwole</span> <span>Fasakin<span class="hero-period" aria-hidden="true">.</span></span></h1>
+   <p class="hero-tagline" data-in style="--i:2">Senior Software Engineer<br>&amp; Solutions Architect</p>
+   <p class="hero-description" data-in style="--i:3">I build the software businesses depend on.<br>Ten years turning complex operations into reliable systems.</p>
    <div class="cta-group" data-in style="--i:3">
     <a href="mailto:oluwolefasakin007@gmail.com?subject=Discuss%20a%20project" class="btn-primary">Discuss a Project</a>
     <a href="#projects" class="btn-secondary">View Selected Work</a>
    </div>
   </div>
-  <div class="hero-right" data-in style="--i:2">
+  <figure class="hero-right" data-in style="--i:2">
    <img src="img/Fash.jpg" alt="Oluwole Fasakin, known as Fash, senior software engineer and solutions architect" class="hero-headshot" width="826" height="790" fetchpriority="high">
-   <h3>Oluwole Fasakin</h3>
-   <p class="title">Call Me Fash</p>
-   <p class="location">Port Harcourt, Nigeria</p>
-  </div>
+   <figcaption><span>Port Harcourt, Nigeria</span><span>Working worldwide</span></figcaption>
+  </figure>
  </div></div></section>
 <section id="about" class="slide" data-label="About" data-enter="right">
  <div class="container approach-layout">
   <div class="approach-copy">
-   <h2 class="approach-headline" data-in style="--i:0">Software you can trust.</h2>
+   <h2 class="approach-headline" data-in style="--i:0"><span>Software you</span> <span>can trust.</span></h2>
    <p class="about-intro" data-in style="--i:1">A system is judged by what it does when a request repeats, a job stops halfway, or the wrong person asks. I design for those moments first, across logistics, member operations, contracts and games.</p>
    <ol class="approach-steps">
     <li class="approach-step" data-in style="--i:2"><span class="approach-step-number">01</span><h3>Decisions live on the server</h3></li>
@@ -280,7 +262,6 @@
                 </div>
 
             </div>
-        <p class="project-note" data-in style="--i:4">Also built: Scimik, Chepperd360 and Borderless Workforce. Production platforms across logistics, member operations, games and contracts.</p>
 </div>
     </section>
 <section id="github" class="slide" data-label="GitHub" data-enter="bottom">
@@ -304,78 +285,24 @@
  <script type="application/json" id="gh-data">[["2025-11-30",0,0],["2025-12-01",1,2],["2025-12-02",1,4],["2025-12-03",1,1],["2025-12-04",1,1],["2025-12-05",1,1],["2025-12-06",0,0],["2025-12-07",1,2],["2025-12-08",0,0],["2025-12-09",2,12],["2025-12-10",1,3],["2025-12-11",0,0],["2025-12-12",0,0],["2025-12-13",0,0],["2025-12-14",1,1],["2025-12-15",1,3],["2025-12-16",1,1],["2025-12-17",0,0],["2025-12-18",0,0],["2025-12-19",0,0],["2025-12-20",0,0],["2025-12-21",0,0],["2025-12-22",0,0],["2025-12-23",1,1],["2025-12-24",0,0],["2025-12-25",0,0],["2025-12-26",1,8],["2025-12-27",0,0],["2025-12-28",3,24],["2025-12-29",0,0],["2025-12-30",1,2],["2025-12-31",1,3],["2026-01-01",0,0],["2026-01-02",2,10],["2026-01-03",0,0],["2026-01-04",2,13],["2026-01-05",1,5],["2026-01-06",1,1],["2026-01-07",0,0],["2026-01-08",1,6],["2026-01-09",3,21],["2026-01-10",2,13],["2026-01-11",1,8],["2026-01-12",1,1],["2026-01-13",0,0],["2026-01-14",0,0],["2026-01-15",0,0],["2026-01-16",0,0],["2026-01-17",4,27],["2026-01-18",2,11],["2026-01-19",0,0],["2026-01-20",1,1],["2026-01-21",1,3],["2026-01-22",0,0],["2026-01-23",0,0],["2026-01-24",0,0],["2026-01-25",1,2],["2026-01-26",1,1],["2026-01-27",1,4],["2026-01-28",2,10],["2026-01-29",1,1],["2026-01-30",1,4],["2026-01-31",0,0],["2026-02-01",0,0],["2026-02-02",1,5],["2026-02-03",1,3],["2026-02-04",1,2],["2026-02-05",2,12],["2026-02-06",1,3],["2026-02-07",0,0],["2026-02-08",0,0],["2026-02-09",1,1],["2026-02-10",2,14],["2026-02-11",2,10],["2026-02-12",1,8],["2026-02-13",1,8],["2026-02-14",1,2],["2026-02-15",4,28],["2026-02-16",4,78],["2026-02-17",4,34],["2026-02-18",1,5],["2026-02-19",1,7],["2026-02-20",1,1],["2026-02-21",0,0],["2026-02-22",1,5],["2026-02-23",3,24],["2026-02-24",0,0],["2026-02-25",3,19],["2026-02-26",2,14],["2026-02-27",1,7],["2026-02-28",1,1],["2026-03-01",1,4],["2026-03-02",1,4],["2026-03-03",1,2],["2026-03-04",0,0],["2026-03-05",1,2],["2026-03-06",0,0],["2026-03-07",0,0],["2026-03-08",1,7],["2026-03-09",1,3],["2026-03-10",1,4],["2026-03-11",1,4],["2026-03-12",4,28],["2026-03-13",1,2],["2026-03-14",2,10],["2026-03-15",1,1],["2026-03-16",1,4],["2026-03-17",1,3],["2026-03-18",0,0],["2026-03-19",1,5],["2026-03-20",0,0],["2026-03-21",1,2],["2026-03-22",1,3],["2026-03-23",1,8],["2026-03-24",0,0],["2026-03-25",0,0],["2026-03-26",1,2],["2026-03-27",1,1],["2026-03-28",0,0],["2026-03-29",1,3],["2026-03-30",1,6],["2026-03-31",1,2],["2026-04-01",1,4],["2026-04-02",2,9],["2026-04-03",2,10],["2026-04-04",2,11],["2026-04-05",0,0],["2026-04-06",0,0],["2026-04-07",1,4],["2026-04-08",0,0],["2026-04-09",1,3],["2026-04-10",2,9],["2026-04-11",1,2],["2026-04-12",1,4],["2026-04-13",2,12],["2026-04-14",1,5],["2026-04-15",0,0],["2026-04-16",4,30],["2026-04-17",0,0],["2026-04-18",0,0],["2026-04-19",0,0],["2026-04-20",1,1],["2026-04-21",1,1],["2026-04-22",1,4],["2026-04-23",3,24],["2026-04-24",1,7],["2026-04-25",0,0],["2026-04-26",0,0],["2026-04-27",0,0],["2026-04-28",1,2],["2026-04-29",1,5],["2026-04-30",1,5],["2026-05-01",1,2],["2026-05-02",1,3],["2026-05-03",0,0],["2026-05-04",1,6],["2026-05-05",2,11],["2026-05-06",1,4],["2026-05-07",0,0],["2026-05-08",1,3],["2026-05-09",0,0],["2026-05-10",2,12],["2026-05-11",1,6],["2026-05-12",1,4],["2026-05-13",1,5],["2026-05-14",1,3],["2026-05-15",1,7],["2026-05-16",0,0],["2026-05-17",0,0],["2026-05-18",2,14],["2026-05-19",2,11],["2026-05-20",0,0],["2026-05-21",1,6],["2026-05-22",1,3],["2026-05-23",1,2],["2026-05-24",1,6],["2026-05-25",0,0],["2026-05-26",0,0],["2026-05-27",1,7],["2026-05-28",2,10],["2026-05-29",0,0],["2026-05-30",1,7],["2026-05-31",0,0],["2026-06-01",1,2],["2026-06-02",1,2],["2026-06-03",1,4],["2026-06-04",1,2],["2026-06-05",0,0],["2026-06-06",0,0],["2026-06-07",1,3],["2026-06-08",1,5],["2026-06-09",1,2],["2026-06-10",1,8],["2026-06-11",0,0],["2026-06-12",0,0],["2026-06-13",0,0],["2026-06-14",1,1],["2026-06-15",1,2],["2026-06-16",1,7],["2026-06-17",1,5],["2026-06-18",2,12],["2026-06-19",1,5],["2026-06-20",0,0],["2026-06-21",0,0],["2026-06-22",0,0],["2026-06-23",0,0],["2026-06-24",1,1],["2026-06-25",0,0],["2026-06-26",1,4],["2026-06-27",1,1],["2026-06-28",0,0],["2026-06-29",2,15],["2026-06-30",0,0],["2026-07-01",0,0],["2026-07-02",4,33],["2026-07-03",1,1],["2026-07-04",0,0],["2026-07-05",1,2],["2026-07-06",0,0],["2026-07-07",0,0],["2026-07-08",0,0],["2026-07-09",1,3],["2026-07-10",2,9],["2026-07-11",0,0],["2026-07-12",1,1],["2026-07-13",2,9],["2026-07-14",2,9],["2026-07-15",1,2],["2026-07-16",2,11],["2026-07-17",1,3],["2026-07-18",0,0],["2026-07-19",0,0],["2026-07-20",0,0],["2026-07-21",0,0],["2026-07-22",1,3],["2026-07-23",0,0],["2026-07-24",1,5],["2026-07-25",4,26],["2026-07-26",2,11],["2026-07-27",1,2],["2026-07-28",1,1],["2026-07-29",1,1],["2026-07-30",1,1],["2026-07-31",1,6],["2026-08-01",1,6],["2026-08-02",1,3],["2026-08-03",1,2],["2026-08-04",1,3],["2026-08-05",2,15],["2026-08-06",2,12],["2026-08-07",0,0],["2026-08-08",1,2],["2026-08-09",2,12],["2026-08-10",1,5],["2026-08-11",1,1],["2026-08-12",3,22],["2026-08-13",1,5],["2026-08-14",2,11],["2026-08-15",1,5],["2026-08-16",2,12],["2026-08-17",1,3],["2026-08-18",3,21],["2026-08-19",0,0],["2026-08-20",1,1],["2026-08-21",2,15],["2026-08-22",2,12],["2026-08-23",0,0],["2026-08-24",2,16],["2026-08-25",2,11],["2026-08-26",0,0],["2026-08-27",0,0],["2026-08-28",1,4],["2026-08-29",1,2],["2026-08-30",1,6],["2026-08-31",0,0],["2026-09-01",1,4],["2026-09-02",1,1],["2026-09-03",1,5],["2026-09-04",2,14],["2026-09-05",1,4],["2026-09-06",2,16],["2026-09-07",1,8],["2026-09-08",1,7],["2026-09-09",1,7],["2026-09-10",0,0],["2026-09-11",2,16],["2026-09-12",0,0],["2026-09-13",0,0],["2026-09-14",2,12],["2026-09-15",2,11],["2026-09-16",1,8],["2026-09-17",1,2],["2026-09-18",0,0],["2026-09-19",0,0],["2026-09-20",1,8],["2026-09-21",1,6],["2026-09-22",1,1],["2026-09-23",0,0],["2026-09-24",0,0],["2026-09-25",1,6],["2026-09-26",1,2],["2026-09-27",0,0],["2026-09-28",0,0],["2026-09-29",1,7],["2026-09-30",1,1],["2026-10-01",1,4],["2026-10-02",1,1],["2026-10-03",0,0],["2026-10-04",2,14],["2026-10-05",1,1],["2026-10-06",1,2],["2026-10-07",1,8],["2026-10-08",1,3],["2026-10-09",0,0],["2026-10-10",0,0],["2026-10-11",1,2],["2026-10-12",1,2],["2026-10-13",1,4],["2026-10-14",0,0],["2026-10-15",1,2],["2026-10-16",0,0],["2026-10-17",1,2],["2026-10-18",0,0],["2026-10-19",1,2],["2026-10-20",1,6],["2026-10-21",2,13],["2026-10-22",2,10],["2026-10-23",1,2],["2026-10-24",0,0],["2026-10-25",1,2],["2026-10-26",1,8],["2026-10-27",1,5],["2026-10-28",1,1],["2026-10-29",2,15],["2026-10-30",1,7],["2026-10-31",1,3],["2026-11-01",2,15],["2026-11-02",4,31],["2026-11-03",2,13],["2026-11-04",1,2],["2026-11-05",3,20],["2026-11-06",2,11],["2026-11-07",0,0],["2026-11-08",1,1],["2026-11-09",1,1],["2026-11-10",2,12],["2026-11-11",1,4],["2026-11-12",1,8],["2026-11-13",2,9],["2026-11-14",1,8],["2026-11-15",0,0],["2026-11-16",2,9],["2026-11-17",1,5],["2026-11-18",0,0],["2026-11-19",1,4],["2026-11-20",2,10],["2026-11-21",4,44],["2026-11-22",4,31],["2026-11-23",4,30],["2026-11-24",1,3],["2026-11-25",1,1],["2026-11-26",2,9],["2026-11-27",1,4],["2026-11-28",1,2],["2026-11-29",2,15],["2026-11-30",0,0]]</script>
 </section>
 
-<section id="brand-strategy" class="slide" data-label="Brands" data-enter="left">
-        <div class="container">
-            <h2 class="section-title" data-in style="--i:0">Brands I've Scaled</h2>
-            <div class="logo-carousel-container" data-in style="--i:1">
-                <div class="logo-carousel-track">
-                    <!-- First set of brands -->
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="Smooth Apply AI">
-                            <div class="placeholder-logo" data-brand="smoothapply">Smooth Apply AI</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="LSTG">
-                            <div class="placeholder-logo" data-brand="lstg">LSTG</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="IMC">
-                            <div class="placeholder-logo" data-brand="imc">IMC</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="PHC CivcX">
-                            <div class="placeholder-logo" data-brand="phc">PHC CivcX</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="T.Valton">
-                            <div class="placeholder-logo" data-brand="tvalton">T.Valton</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="EPC">
-                            <div class="placeholder-logo" data-brand="epc">EPC</div>
-                        </a>
-                    </div>
-                    <!-- Duplicate set for infinite scroll -->
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="Smooth Apply AI">
-                            <div class="placeholder-logo" data-brand="smoothapply">Smooth Apply AI</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="LSTG">
-                            <div class="placeholder-logo" data-brand="lstg">LSTG</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="IM">
-                            <div class="placeholder-logo" data-brand="imc">IMC</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="PHC CivcX">
-                            <div class="placeholder-logo" data-brand="phc">PHC CivcX</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="T.Valton">
-                            <div class="placeholder-logo" data-brand="tvalton">T.Valton</div>
-                        </a>
-                    </div>
-                    <div class="brand-logo-card">
-                        <a href="#" aria-label="EPC">
-                            <div class="placeholder-logo" data-brand="epc">EPC</div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            
-        </div>
-    </section>
+<section id="brand-strategy" class="slide" data-label="Teams" data-enter="left">
+ <div class="container teams-layout">
+  <p class="teams-intro" data-in style="--i:0">Good work starts with good people.</p>
+  <h2 class="teams-title" data-in style="--i:1">I Love Great Teams</h2>
+  <ul class="team-list" aria-label="Teams I have worked with" data-in style="--i:2">
+   <li>Witslens</li>
+   <li>Formsaly</li>
+   <li>Bizhash</li>
+   <li>SolacePointe</li>
+   <li>Borderless Workforce</li>
+   <li>Scimik</li>
+   <li>Chepperd</li>
+   <li>TechCurious</li>
+   <li>PHC CivicX</li>
+   <li>Cinelode Media</li>
+  </ul>
+ </div>
+</section>
 <section id="thought-leadership" class="slide" data-label="Research" data-enter="bottom">
         <div class="container">
             <h2 class="section-title" data-in style="--i:0">Thought Leadership &amp; Research</h2>

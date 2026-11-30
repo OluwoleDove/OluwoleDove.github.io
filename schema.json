@@ -19,7 +19,12 @@
       "dateModified": "2026-11-30",
       "mainEntity": {
         "@id": "https://oluwoledove.github.io/#person"
-      }
+      },
+      "isPartOf": {
+        "@id": "https://oluwoledove.github.io/#website"
+      },
+      "inLanguage": "en",
+      "description": "Portfolio of Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria."
     },
     {
       "@type": "Person",
@@ -30,7 +35,7 @@
         "Oluwole Dove"
       ],
       "jobTitle": "Senior Software Engineer and Solutions Architect",
-      "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building production systems for logistics, member operations, contracts and games, with scoped access, consistent state and planned recovery.",
+      "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria, with ten years building reliable business software for teams worldwide.",
       "url": "https://oluwoledove.github.io/",
       "image": "https://oluwoledove.github.io/img/Fash.jpg",
       "email": "mailto:oluwolefasakin007@gmail.com",
@@ -44,11 +49,6 @@
         "@type": "CollegeOrUniversity",
         "name": "Federal University of Technology, Akure",
         "sameAs": "https://www.futa.edu.ng/"
-      },
-      "founder": {
-        "@type": "Organization",
-        "name": "Formsaly",
-        "url": "https://formsaly.bizhash.com/"
       },
       "award": "Bronze Winner, CHARM Africa Engage 2024 Hackathon",
       "sameAs": [
@@ -75,42 +75,26 @@
     },
     {
       "@type": "ItemList",
-      "name": "Selected work",
+      "@id": "https://oluwoledove.github.io/#selected-work",
+      "name": "Selected software projects",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Formsaly, voice first forms and plans"
+          "name": "Formsaly",
+          "url": "https://formsaly.bizhash.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "My Solace Pointe, telepsychiatry platform"
+          "name": "My Solace Pointe",
+          "url": "https://mysolacepointe.com/"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Witslens, game and school arcade platform"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "Scimik, transportation operations"
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "name": "Chepperd360, member operations"
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "name": "Witslens, game and school arcade"
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "name": "Borderless Workforce, contract workflows"
+          "name": "Witslens",
+          "url": "https://witslens.com/"
         }
       ]
     }

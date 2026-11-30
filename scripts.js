@@ -67,6 +67,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }, { passive: true });
 
     window.addEventListener('keydown', function (event) {
+        if (event.target.closest('input, textarea, select, [contenteditable]')) return;
         var next = ['ArrowDown', 'ArrowRight', 'PageDown'];
         var previous = ['ArrowUp', 'ArrowLeft', 'PageUp'];
         if (next.indexOf(event.key) > -1) { event.preventDefault(); goTo(current + 1); }
@@ -95,6 +96,8 @@ document.addEventListener('DOMContentLoaded', function () {
             event.preventDefault();
             goTo(index);
             navMenu.classList.remove('nav-open');
+            mobileToggle.textContent = 'Menu';
+            mobileToggle.setAttribute('aria-expanded', 'false');
         });
     });
     window.addEventListener('hashchange', function () { goTo(Math.max(indexOfId(location.hash.slice(1)), 0)); });
@@ -102,6 +105,7 @@ document.addEventListener('DOMContentLoaded', function () {
     mobileToggle.addEventListener('click', function () {
         var open = navMenu.classList.toggle('nav-open');
         mobileToggle.textContent = open ? 'Close' : 'Menu';
+        mobileToggle.setAttribute('aria-expanded', String(open));
     });
 
     // Light and dark theme, dark by default.
@@ -116,16 +120,6 @@ document.addEventListener('DOMContentLoaded', function () {
     themeButton.addEventListener('click', function () {
         setTheme(document.body.classList.contains('light-mode') ? 'dark' : 'light');
     });
-
-    // Brands: a second row that runs the other way.
-    var firstRow = document.querySelector('.logo-carousel-container');
-    if (firstRow) {
-        var secondRow = firstRow.cloneNode(true);
-        secondRow.classList.add('rev');
-        secondRow.setAttribute('aria-hidden', 'true');
-        secondRow.removeAttribute('data-in');
-        firstRow.parentNode.appendChild(secondRow);
-    }
 
     // GitHub tracker: the real contribution calendar, drawn cell by cell and refreshed live when the API answers.
     var ghGrid = document.getElementById('gh-grid');
@@ -191,45 +185,6 @@ document.addEventListener('DOMContentLoaded', function () {
             .catch(function () {});
     }
 
-    // Hero: the name assembles letter by letter. The text stays real for readers and crawlers.
-    var title = document.querySelector('.hero-main-title');
-    var fullName = title.textContent.trim();
-    title.setAttribute('aria-label', fullName);
-    title.removeAttribute('data-in');
-    title.textContent = '';
-    var charIndex = 0;
-    fullName.split(' ').forEach(function (word, wordIndex, words) {
-        var wrapper = document.createElement('span');
-        wrapper.className = 'char-word';
-        wrapper.setAttribute('aria-hidden', 'true');
-        word.split('').forEach(function (letter) {
-            var span = document.createElement('span');
-            span.className = 'char';
-            span.style.setProperty('--k', charIndex++);
-            span.textContent = letter;
-            wrapper.appendChild(span);
-        });
-        title.appendChild(wrapper);
-        if (wordIndex < words.length - 1) { title.appendChild(document.createTextNode(' ')); charIndex++; }
-    });
-
-    // Hero: spotlight and portrait tilt follow the pointer.
-    var hero = document.getElementById('hero');
-    var headshot = document.querySelector('.hero-headshot');
-    hero.addEventListener('mousemove', function (event) {
-        var box = hero.getBoundingClientRect();
-        var x = (event.clientX - box.left) / box.width;
-        var y = (event.clientY - box.top) / box.height;
-        hero.style.setProperty('--mx', (x * 100) + '%');
-        hero.style.setProperty('--my', (y * 100) + '%');
-        headshot.style.setProperty('--tx', ((x - 0.5) * 14) + 'deg');
-        headshot.style.setProperty('--ty', ((0.5 - y) * 10) + 'deg');
-    });
-    hero.addEventListener('mouseleave', function () {
-        headshot.style.setProperty('--tx', '0deg');
-        headshot.style.setProperty('--ty', '0deg');
-    });
-
     // Contact: the local time in Port Harcourt.
     var clock = document.getElementById('clock-time');
     function tick() {
@@ -239,6 +194,7 @@ document.addEventListener('DOMContentLoaded', function () {
     setInterval(tick, 15000);
 
     // Land on the requested slide without animating it in from off screen.
+    document.documentElement.classList.add('deck-ready');
     slides.forEach(function (slide) { slide.style.transition = 'none'; });
     goTo(Math.max(indexOfId(location.hash.slice(1)), 0), true);
     slides[0].offsetHeight;
