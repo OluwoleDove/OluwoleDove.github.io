@@ -121,6 +121,16 @@ document.addEventListener('DOMContentLoaded', function () {
         setTheme(document.body.classList.contains('light-mode') ? 'dark' : 'light');
     });
 
+    // Preserve the original team section's opposing scrolling rows.
+    var firstRow = document.querySelector('.logo-carousel-container');
+    if (firstRow) {
+        var secondRow = firstRow.cloneNode(true);
+        secondRow.classList.add('rev');
+        secondRow.setAttribute('aria-hidden', 'true');
+        secondRow.removeAttribute('data-in');
+        firstRow.parentNode.appendChild(secondRow);
+    }
+
     // GitHub tracker: the real contribution calendar, drawn cell by cell and refreshed live when the API answers.
     var ghGrid = document.getElementById('gh-grid');
     var ghTip = document.getElementById('gh-tip');

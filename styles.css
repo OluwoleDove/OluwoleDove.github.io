@@ -2084,7 +2084,7 @@ body.light-mode .deck section#about, body.light-mode .deck section#thought-leade
 .mobile-nav-toggle { font-family: inherit; font-size: 1rem; font-weight: 500; }
 @media (max-width: 992px) { .count { display: none; } .approach-visual::before { margin-left: 4rem; } }
 
-/* A portrait-led introduction: solid colour, generous type, quiet details. */
+/* Editorial hero: personal introduction, clear proposition and a full portrait. */
 #hero {
     --bg-color: #171c24;
     --text-white: #f3f6fb;
@@ -2100,13 +2100,14 @@ body.light-mode #hero {
     --primary-accent: #1769d2;
 }
 #hero > .container { max-width: 1440px; padding-inline: clamp(1.25rem, 6vw, 6rem); }
-#hero .hero-layout { display: grid; grid-template-columns: 1.15fr 0.85fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
+#hero .hero-layout { display: grid; grid-template-columns: 1.4fr 0.8fr; align-items: center; gap: clamp(2rem, 6vw, 6rem); }
 #hero .hero-left { min-width: 0; text-align: left; }
-.hero-intro { font-size: 1rem; color: var(--text-light); margin-bottom: 1.5rem; }
-#hero .hero-main-title { max-width: none; font-size: clamp(4.5rem, 8.2vw, 8.5rem); line-height: 0.94; letter-spacing: -0.075em; margin-bottom: 1.75rem; }
+.hero-intro { font-size: 1.125rem; font-weight: 600; letter-spacing: -0.02em; color: var(--text-white); margin-bottom: 2.5rem; line-height: 1.6; }
+.hero-intro span { color: var(--text-medium); font-weight: 400; margin-left: 0.5rem; }
+#hero .hero-main-title { max-width: none; font-size: clamp(2.75rem, 5.3vw, 5.5rem); line-height: 1.08; letter-spacing: -0.065em; margin-bottom: 2rem; }
 .hero-main-title > span { display: block; white-space: nowrap; }
-.hero-period { color: var(--primary-accent); }
-#hero .hero-tagline { font-size: clamp(1.2rem, 1.9vw, 1.8rem); font-weight: 500; line-height: 1.4; color: var(--text-white); margin-bottom: 1.25rem; }
+.hero-emphasis { color: var(--primary-accent); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; letter-spacing: -0.06em; }
+#hero .hero-tagline { font-size: 1rem; font-weight: 500; line-height: 1.4; color: var(--text-white); margin-bottom: 1.25rem; }
 #hero .hero-description { font-size: 1rem; line-height: 1.8; margin-bottom: 1.75rem; max-width: 48ch; }
 #hero .cta-group { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: flex-start; }
 #hero .btn-primary, #hero .btn-secondary { font-size: 1rem; padding: 0.85rem 1.25rem; border-radius: 4px; box-shadow: none; margin: 0; }
@@ -2115,40 +2116,151 @@ body.light-mode #hero {
 body.light-mode #hero .btn-primary { color: #fff; background: #1769d2; }
 #hero .btn-secondary { color: var(--text-white); border: 1px solid var(--border-color); }
 #hero .btn-secondary:hover { background: var(--secondary-dark); }
-#hero .hero-right, #hero .hero-right:hover { display: block; width: 100%; max-width: 450px; justify-self: end; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; transform: none; }
+#hero .hero-right, #hero .hero-right:hover { display: block; width: 100%; max-width: 380px; justify-self: end; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; transform: none; }
 #hero .hero-headshot, #hero .hero-right:hover .hero-headshot { display: block; width: 100%; max-width: none; height: auto; aspect-ratio: 0.91; object-fit: cover; object-position: 50% 35%; border: 0; border-radius: 3px; box-shadow: none; margin: 0; transform: none; }
 .hero-right figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.4rem 1rem; margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--border-color); color: var(--text-medium); font-size: 0.875rem; text-align: left; }
 .hero-right figcaption span:last-child { color: var(--text-light); }
 .approach-headline { max-width: none; font-size: clamp(2.75rem, 4.5vw, 4.5rem); line-height: 1.05; }
 .approach-headline span { display: block; white-space: nowrap; }
-.teams-intro { color: var(--text-medium); margin-bottom: 1rem; }
-.teams-title { font-size: clamp(2.75rem, 6vw, 5.5rem); letter-spacing: -0.065em; line-height: 1.06; margin-bottom: 3rem; }
-.team-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; gap: 0 2.5rem; }
-.team-list li { display: flex; align-items: center; min-height: 5rem; border-top: 1px solid var(--border-color); padding: 1rem 0; color: var(--text-white); font-size: clamp(1.1rem, 2vw, 1.6rem); font-weight: 600; letter-spacing: -0.035em; transition: color 200ms ease, padding-left 200ms ease; }
-.team-list li:hover { color: var(--primary-accent); padding-left: 0.4rem; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--primary-accent); outline-offset: 5px; }
 html:not(.deck-ready) .slide { position: relative; transform: none; opacity: 1; visibility: visible; }
 html:not(.deck-ready) [data-in] { opacity: 1; transform: none; }
 html:not(.deck-ready) .count { display: none; }
 @media (max-width: 992px) {
     #hero .hero-layout { grid-template-columns: 1.2fr 0.8fr; gap: 2rem; }
-    #hero .hero-main-title { font-size: clamp(3.6rem, 8.5vw, 6rem); }
+    #hero .hero-main-title { font-size: clamp(2.4rem, 5vw, 4rem); }
     #hero .hero-description br { display: none; }
     .approach-layout { gap: 2rem; }
     .approach-headline { font-size: clamp(2.4rem, 4.5vw, 3rem); }
 }
 @media (max-width: 680px) {
     #hero .hero-layout { grid-template-columns: 1fr; gap: 2.25rem; }
-    #hero .hero-main-title { font-size: clamp(3.5rem, 15vw, 6rem); }
+    #hero .hero-main-title { font-size: clamp(1.8rem, 8.4vw, 3.5rem); }
     #hero .hero-right { max-width: none; justify-self: start; }
     #hero .hero-headshot { aspect-ratio: 1.15; object-position: 50% 25%; }
     .hero-intro { margin-bottom: 1rem; }
-    .team-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.25rem; }
-    .team-list li { font-size: 1.1rem; }
     .teams-title { margin-bottom: 2rem; }
     .approach-headline { font-size: clamp(2.25rem, 9.5vw, 3.75rem); }
     .approach-layout { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .team-list li { transition: none; }
+}
+
+/* 10. BRAND STRATEGY SECTION */
+#brand-strategy {
+    background-color: var(--primary-dark);
+    transition: background-color var(--transition-medium) var(--ease-smooth);
+    padding: 6rem 0;
+    overflow: hidden;
+}
+
+.logo-carousel-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.logo-carousel-track {
+    display: flex;
+    width: calc(200px * 12);
+    animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-200px * 6)); }
+}
+
+.brand-logo-card {
+    width: 200px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.5rem;
+    flex-shrink: 0;
+}
+
+.brand-logo-card a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.6;
+    filter: grayscale(100%);
+    transition: opacity var(--transition-speed) var(--ease-smooth),
+                filter var(--transition-speed) var(--ease-smooth),
+                transform var(--transition-speed) var(--ease-smooth);
+}
+
+.brand-logo-card a:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.1);
+    text-decoration: none;
+}
+
+.brand-logo-card img {
+    max-width: 130px;
+    max-height: 50px;
+    object-fit: contain;
+}
+
+.brand-logo-card .placeholder-logo {
+    width: 130px;
+    height: 50px;
+    border: 2px dashed var(--border-color);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-medium);
+    text-align: center;
+    line-height: 1.3;
+    transition: border-color var(--transition-speed) var(--ease-smooth),
+                color var(--transition-speed) var(--ease-smooth);
+}
+
+.brand-logo-card a:hover .placeholder-logo {
+    border-color: var(--primary-accent);
+    color: var(--primary-accent);
+}
+
+body.light-mode .brand-logo-card a {
+    opacity: 0.8;
+    filter: grayscale(80%);
+}
+
+body.light-mode .brand-logo-card a:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+}
+
+
+/* Original opposing rows, with the updated teams and solid edges. */
+.logo-carousel-container.rev { margin-top: 1rem; }
+.rev .placeholder-logo { color: transparent !important; -webkit-text-stroke: 1px var(--text-medium); }
+/* Brands: large wordmarks, faded edges, pause on hover */
+.logo-carousel-container { mask-image: none; -webkit-mask-image: none; }
+.logo-carousel-track { width: max-content; animation: marquee 34s linear infinite; }
+.rev .logo-carousel-track { animation-name: marquee; animation-direction: reverse; animation-duration: 44s; }
+.logo-carousel-container:hover .logo-carousel-track { animation-play-state: paused; }
+.brand-logo-card { width: auto; height: auto; padding: 1.1rem 3.2rem; }
+.brand-logo-card .placeholder-logo { font-size: clamp(2rem, 4.2vw, 3.6rem); opacity: 0.9; color: var(--text-white); }
+.rev .placeholder-logo { -webkit-text-stroke-width: 1.5px; -webkit-text-stroke-color: var(--text-medium); }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+
+.brand-logo-card .placeholder-logo { width: auto; height: auto; border: 0; border-radius: 0; white-space: nowrap; font-weight: 800; letter-spacing: -0.05em; line-height: 1.3; }
+.logo-carousel-track { animation-duration: 48s; }
+.rev .logo-carousel-track { animation-duration: 60s; }
+@media (prefers-reduced-motion: reduce) {
+ .logo-carousel-track { animation: none; width: auto; flex-wrap: wrap; justify-content: center; }
+ .brand-logo-card[aria-hidden="true"], .logo-carousel-container.rev { display: none; }
+ .brand-logo-card { padding: 0.75rem 1rem; }
+ .brand-logo-card .placeholder-logo { font-size: 1.5rem; white-space: normal; }
 }
