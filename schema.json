@@ -20,7 +20,7 @@
       "@id": "https://oluwoledove.github.io/#profile",
       "url": "https://oluwoledove.github.io/",
       "name": "Oluwole Fasakin, Senior Software Engineer and Solutions Architect",
-      "dateModified": "2026-11-30",
+      "dateModified": "2026-12-04",
       "mainEntity": {
         "@id": "https://oluwoledove.github.io/#person"
       },
@@ -28,7 +28,7 @@
         "@id": "https://oluwoledove.github.io/#website"
       },
       "inLanguage": "en",
-      "description": "Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building reliable software for teams worldwide.",
+      "description": "Senior software engineer and solutions architect for remote teams in the US, Europe and Asia. Web applications, integrations and business automation.",
       "primaryImageOfPage": {
         "@id": "https://oluwoledove.github.io/#portrait"
       },
@@ -50,7 +50,7 @@
         "Oluwole Dove"
       ],
       "jobTitle": "Senior Software Engineer and Solutions Architect",
-      "description": "Oluwole Fasakin, known as Fash, is a senior software engineer and solutions architect in Port Harcourt, Nigeria, with ten years building reliable business software for teams worldwide.",
+      "description": "Oluwole Fasakin (Fash) is a senior software engineer and solutions architect in Port Harcourt, Nigeria, with ten years of architecture, engineering and delivery. Available for remote projects with teams in the US, Europe and Asia.",
       "url": "https://oluwoledove.github.io/",
       "image": {
         "@id": "https://oluwoledove.github.io/#portrait"
@@ -87,10 +87,39 @@
         "MySQL",
         "PostgreSQL",
         "AWS",
-        "Google Cloud"
+        "Google Cloud",
+        "Web application development",
+        "Business process automation",
+        "API integrations"
       ],
       "mainEntityOfPage": {
         "@id": "https://oluwoledove.github.io/#profile"
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#software-architecture"
+          },
+          "url": "https://oluwoledove.github.io/#contact"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#product-engineering"
+          },
+          "url": "https://oluwoledove.github.io/#contact"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#business-integrations"
+          },
+          "url": "https://oluwoledove.github.io/#contact"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://oluwoledove.github.io/#engineering-services"
       }
     },
     {
@@ -183,6 +212,124 @@
           }
         }
       ]
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://oluwoledove.github.io/#engineering-services",
+      "name": "Remote software engineering and architecture services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#software-architecture"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#product-engineering"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#business-integrations"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://oluwoledove.github.io/#software-architecture",
+      "name": "Software architecture and technical direction",
+      "serviceType": "Software architecture consulting",
+      "description": "Architecture for reliable business software, including access control, transactional integrity and recovery.",
+      "url": "https://oluwoledove.github.io/#contact",
+      "provider": {
+        "@id": "https://oluwoledove.github.io/#person"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Continent",
+          "name": "Europe"
+        },
+        {
+          "@type": "Continent",
+          "name": "Asia"
+        }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://oluwoledove.github.io/#contact",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://oluwoledove.github.io/#product-engineering",
+      "name": "Product engineering and delivery",
+      "serviceType": "Custom web application development",
+      "description": "Web application engineering and delivery, with selected work in forms, telepsychiatry platforms and gamified learning.",
+      "url": "https://oluwoledove.github.io/#contact",
+      "provider": {
+        "@id": "https://oluwoledove.github.io/#person"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Continent",
+          "name": "Europe"
+        },
+        {
+          "@type": "Continent",
+          "name": "Asia"
+        }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://oluwoledove.github.io/#contact",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://oluwoledove.github.io/#business-integrations",
+      "name": "Business automation and integrations",
+      "serviceType": "Business process automation and API integration",
+      "description": "Software for complex business workflows, idempotent APIs and background job processing.",
+      "url": "https://oluwoledove.github.io/#contact",
+      "provider": {
+        "@id": "https://oluwoledove.github.io/#person"
+      },
+      "areaServed": [
+        "Worldwide",
+        {
+          "@type": "Country",
+          "name": "United States"
+        },
+        {
+          "@type": "Continent",
+          "name": "Europe"
+        },
+        {
+          "@type": "Continent",
+          "name": "Asia"
+        }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://oluwoledove.github.io/#contact",
+        "availableLanguage": "English"
+      }
     }
   ]
 }

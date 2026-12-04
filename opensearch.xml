@@ -6,7 +6,7 @@
     <ShortName>Oluwole</ShortName>
 
     <!-- Full description of the search engine -->
-    <Description>Search Oluwole Fasakin's portfolio - Senior Software Engineer and Solutions Architect, building RBAC systems for everyday business operations and deploying them on the cloud.</Description>
+    <Description>Search the software engineering, architecture, projects and research portfolio of Oluwole Fasakin.</Description>
 
     <!-- Tags for categorization -->
     <Tags>portfolio developer architect data engineering software projects</Tags>
@@ -37,7 +37,7 @@
     <OutputEncoding>UTF-8</OutputEncoding>
 
     <!-- Language -->
-    <Language>en-NG</Language>
+    <Language>en</Language>
 
     <!-- Syndication right (open for anyone to use) -->
     <SyndicationRight>open</SyndicationRight>

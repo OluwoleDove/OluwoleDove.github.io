@@ -1,12 +1,12 @@
 {
     "version": "https://jsonfeed.org/version/1.1",
-    "title": "Oluwole Fasakin - Software Engineer & Solutions Architect",
+    "title": "Oluwole Fasakin | Software Engineer & Solutions Architect",
     "home_page_url": "https://oluwoledove.github.io/",
     "feed_url": "https://oluwoledove.github.io/feed.json",
-    "description": "Oluwole Fasakin (Fash), senior software engineer and solutions architect in Port Harcourt, Nigeria. Ten years building reliable software for teams worldwide.",
+    "description": "Senior software engineer and solutions architect for remote teams in the US, Europe and Asia. Web applications, integrations and business automation.",
     "icon": "https://oluwoledove.github.io/img/Fash.jpg",
     "favicon": "https://oluwoledove.github.io/img/favicon.ico",
-    "language": "en-NG",
+    "language": "en",
     "authors": [
         {
             "name": "Oluwole Fasakin",
@@ -15,6 +15,21 @@
         }
     ],
     "items": [
+        {
+            "id": "https://oluwoledove.github.io/#portfolio-update-2026-12",
+            "url": "https://oluwoledove.github.io/",
+            "title": "Software engineering and architecture for teams worldwide",
+            "content_html": "<p>Explore software architecture, product engineering and business automation services, selected projects and research by Oluwole Fasakin. Available for remote projects with teams in the US, Europe and Asia.</p>",
+            "summary": "Senior software engineer and solutions architect for remote teams in the US, Europe and Asia. Web applications, integrations and business automation.",
+            "date_published": "2026-12-04T00:00:00Z",
+            "tags": [
+                "software engineering",
+                "software architecture",
+                "business automation",
+                "remote collaboration"
+            ],
+            "language": "en"
+        },
         {
             "id": "https://oluwoledove.github.io/#portfolio-update-2026-10",
             "url": "https://oluwoledove.github.io/",
@@ -28,7 +43,12 @@
                     "name": "Oluwole Fasakin"
                 }
             ],
-            "tags": ["portfolio", "solutions architecture", "cloud engineering", "software"],
+            "tags": [
+                "portfolio",
+                "solutions architecture",
+                "cloud engineering",
+                "software"
+            ],
             "language": "en"
         },
         {
@@ -43,7 +63,12 @@
                     "name": "Oluwole Fasakin"
                 }
             ],
-            "tags": ["software", "forms", "lead generation", "project"],
+            "tags": [
+                "software",
+                "forms",
+                "lead generation",
+                "project"
+            ],
             "language": "en"
         },
         {
@@ -58,7 +83,11 @@
                     "name": "Oluwole Fasakin"
                 }
             ],
-            "tags": ["healthcare", "telepsychiatry", "project"],
+            "tags": [
+                "healthcare",
+                "telepsychiatry",
+                "project"
+            ],
             "language": "en"
         },
         {
@@ -73,7 +102,12 @@
                     "name": "Oluwole Fasakin"
                 }
             ],
-            "tags": ["research", "publication", "diabetes", "meta-analysis"],
+            "tags": [
+                "research",
+                "publication",
+                "diabetes",
+                "meta-analysis"
+            ],
             "language": "en"
         },
         {
@@ -89,7 +123,12 @@
                     "name": "Oluwole Fasakin"
                 }
             ],
-            "tags": ["research", "publication", "health", "meta-analysis"],
+            "tags": [
+                "research",
+                "publication",
+                "health",
+                "meta-analysis"
+            ],
             "language": "en"
         },
         {
@@ -105,7 +144,12 @@
                     "name": "Oluwole Fasakin"
                 }
             ],
-            "tags": ["research", "publication", "health", "One Health"],
+            "tags": [
+                "research",
+                "publication",
+                "health",
+                "One Health"
+            ],
             "language": "en"
         }
     ]

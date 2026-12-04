@@ -10,7 +10,9 @@ document.addEventListener('DOMContentLoaded', function () {
     var now = document.getElementById('now');
     var current = -1;
     var locked = false;
-    var LOCK_MS = 1000;
+    var LOCK_MS = 1100;
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var transitionTimer;
 
     document.getElementById('total').textContent = pad(slides.length);
 
@@ -34,18 +36,39 @@ document.addEventListener('DOMContentLoaded', function () {
         if (index < 0 || index >= slides.length || index === current) return;
         if (locked && !instant) return;
         locked = !instant;
-        setTimeout(function () { locked = false; }, LOCK_MS);
+        clearTimeout(transitionTimer);
 
         var previous = current;
         current = index;
-        if (previous > -1 && index > previous) setExit(slides[previous], slides[index].dataset.enter);
+        var incoming = slides[index];
+        var direction = incoming.dataset.enter || 'right';
+        var opposite = { right: 'left', left: 'right', top: 'bottom', bottom: 'top' };
+        if (previous > index) direction = opposite[direction];
+        var entrances = { right: 'translateX(100%)', left: 'translateX(-100%)', top: 'translateY(-100%)', bottom: 'translateY(100%)' };
+        incoming.style.transition = 'none';
+        incoming.style.setProperty('--from', entrances[direction]);
+        incoming.classList.remove('is-past', 'is-leaving', 'is-revealed');
+        incoming.offsetHeight;
+        incoming.style.transition = instant ? 'none' : '';
+        if (previous > -1) setExit(slides[previous], direction);
         progressBar.style.width = ((index + 1) / slides.length * 100) + '%';
         slides.forEach(function (slide, i) {
             slide.classList.toggle('is-active', i === index);
-            slide.classList.toggle('is-past', i < index);
+            slide.classList.toggle('is-past', i === previous);
+            slide.classList.toggle('is-leaving', i === previous);
+            if (i !== index && i !== previous) slide.classList.remove('is-revealed');
             if (i === index) { slide.removeAttribute('inert'); slide.scrollTop = 0; }
             else { slide.setAttribute('inert', ''); }
         });
+        // Paint the concealed content before revealing it, including the first visit.
+        incoming.offsetHeight;
+        requestAnimationFrame(function () {
+            if (current === index) incoming.classList.add('is-revealed');
+        });
+        transitionTimer = setTimeout(function () {
+            locked = false;
+            if (previous > -1) slides[previous].classList.remove('is-leaving', 'is-revealed');
+        }, instant || reducedMotion ? 0 : LOCK_MS);
         navLinks.forEach(function (link) {
             link.classList.toggle('active', link.getAttribute('href') === '#' + slides[index].id);
         });
@@ -63,6 +86,8 @@ document.addEventListener('DOMContentLoaded', function () {
     function step(direction) { if (!canScroll(direction)) goTo(current + direction); }
 
     window.addEventListener('wheel', function (event) {
+        if (event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+        if (navMenu.classList.contains('nav-open')) return;
         if (Math.abs(event.deltaY) > 12) step(event.deltaY > 0 ? 1 : -1);
     }, { passive: true });
 
@@ -78,16 +103,24 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var touchStart = null;
     window.addEventListener('touchstart', function (event) {
-        touchStart = { x: event.touches[0].clientX, y: event.touches[0].clientY };
+        if (event.touches.length !== 1 || navMenu.classList.contains('nav-open')) { touchStart = null; return; }
+        touchStart = { x: event.touches[0].clientX, y: event.touches[0].clientY, scrollTop: slides[current].scrollTop, scrollMax: slides[current].scrollHeight - slides[current].clientHeight };
     }, { passive: true });
     window.addEventListener('touchend', function (event) {
         if (!touchStart) return;
         var dx = event.changedTouches[0].clientX - touchStart.x;
         var dy = event.changedTouches[0].clientY - touchStart.y;
-        var dominant = Math.abs(dx) > Math.abs(dy) ? dx : dy;
+        var start = touchStart;
         touchStart = null;
-        if (Math.abs(dominant) > 60) step(dominant < 0 ? 1 : -1);
+        if (Math.abs(dx) > Math.abs(dy)) {
+            if (Math.abs(dx) > 60) goTo(current + (dx < 0 ? 1 : -1));
+        } else if (Math.abs(dy) > 60) {
+            var direction = dy < 0 ? 1 : -1;
+            var wasScrollable = direction > 0 ? start.scrollTop < start.scrollMax - 2 : start.scrollTop > 2;
+            if (!wasScrollable) goTo(current + direction);
+        }
     }, { passive: true });
+    window.addEventListener('touchcancel', function () { touchStart = null; }, { passive: true });
 
     document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
         anchor.addEventListener('click', function (event) {
@@ -112,6 +145,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var themeButton = document.getElementById('theme-toggle');
     function setTheme(theme) {
         document.body.classList.toggle('light-mode', theme === 'light');
+        themeButton.setAttribute('aria-label', theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
         try { localStorage.setItem('theme', theme); } catch (e) {}
     }
     var saved = null;
@@ -151,7 +185,14 @@ document.addEventListener('DOMContentLoaded', function () {
         document.getElementById('gh-best').textContent = best;
     }
 
+    var contributionYear = new Date().getFullYear();
+    function thisYear(days) {
+        var today = new Date();
+        var end = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+        return days.filter(function (day) { return day[0].slice(0, 4) === String(contributionYear) && day[0] <= end; });
+    }
     function drawTracker(days) {
+        days = thisYear(days);
         renderStats(days);
         var months = document.getElementById('gh-months');
         ghGrid.innerHTML = '';
@@ -166,6 +207,8 @@ document.addEventListener('DOMContentLoaded', function () {
             cell.dataset.l = day[1];
             cell.style.setProperty('--c', column);
             cell.style.setProperty('--r', row);
+            cell.style.gridColumn = column + 1;
+            cell.style.gridRow = row + 1;
             var label = date.toLocaleDateString('en', { month: 'long', day: 'numeric', year: 'numeric' });
             cell.dataset.tip = (day[2] === 0 ? 'No contributions' : day[2] + (day[2] === 1 ? ' contribution' : ' contributions')) + ' on ' + label;
             ghGrid.appendChild(cell);
@@ -185,11 +228,11 @@ document.addEventListener('DOMContentLoaded', function () {
             if (event.target.dataset.tip) ghTip.textContent = event.target.dataset.tip;
         });
         // Live refresh. If the request is blocked or fails, the embedded snapshot stays.
-        fetch('https://github-contributions-api.jogruber.de/v4/OluwoleDove?y=last')
-            .then(function (response) { return response.json(); })
+        fetch('https://github-contributions-api.jogruber.de/v4/OluwoleDove?y=' + contributionYear)
+            .then(function (response) { if (!response.ok) throw new Error('Contribution refresh failed'); return response.json(); })
             .then(function (data) {
                 var live = data.contributions.map(function (d) { return [d.date, d.level, d.count]; });
-                if (live.length > 300) {
+                if (thisYear(live).length > 0) {
                     drawTracker(live);
                 }
             })
@@ -206,7 +249,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Land on the requested slide without animating it in from off screen.
     document.documentElement.classList.add('deck-ready');
-    slides.forEach(function (slide) { slide.style.transition = 'none'; });
     goTo(Math.max(indexOfId(location.hash.slice(1)), 0), true);
     slides[0].offsetHeight;
     requestAnimationFrame(function () { slides.forEach(function (slide) { slide.style.transition = ''; }); });

@@ -1,0 +1,56 @@
+:root {
+    color-scheme: dark;
+    --letter-bg: #171c24;
+    --letter-heading: #f3f6fb;
+    --letter-text: #c6cfda;
+    --letter-muted: #a4b1c2;
+    --letter-accent: #91b0dd;
+    --letter-border: rgba(178, 195, 215, .18);
+}
+
+html.light-mode {
+    color-scheme: light;
+    --letter-bg: #f7f9fc;
+    --letter-heading: #172335;
+    --letter-text: #465468;
+    --letter-muted: #57677b;
+    --letter-accent: #35679d;
+    --letter-border: #dce4ed;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--letter-bg); color: var(--letter-text); font-family: 'Inter', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--letter-accent); text-decoration-thickness: 1px; text-underline-offset: .25em; }
+a:hover { color: var(--letter-heading); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--letter-accent); outline-offset: 5px; }
+.letter { width: min(100%, 960px); padding: 0 clamp(1.25rem, 5vw, 4rem) 4rem; margin: 0 auto; }
+.letter-nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.5rem 0; border-bottom: 1px solid var(--letter-border); font-size: .9375rem; }
+.letter-nav a { color: var(--letter-muted); text-decoration: none; }
+.letter-nav a:hover { color: var(--letter-heading); }
+.letter-nav button { color: var(--letter-muted); background: transparent; border: 1px solid var(--letter-border); padding: .5rem .75rem; font: inherit; border-radius: 2px; cursor: pointer; }
+.letter-nav button:hover { color: var(--letter-heading); border-color: var(--letter-accent); }
+.letter-header { padding: clamp(2.5rem, 6vw, 4rem) 0 2rem; }
+.letter-byline { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; color: var(--letter-muted); font-size: .875rem; }
+.letter-author { display: inline-flex; align-items: center; gap: .8rem; color: var(--letter-heading); text-decoration: none; font-size: .9375rem; }
+.letter-author img { width: 44px; height: 44px; object-fit: cover; object-position: 50% 25%; border-radius: 50%; }
+.author-alias { color: var(--letter-muted); margin-left: .25rem; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 400; letter-spacing: -.055em; line-height: 1.12; color: var(--letter-heading); margin: 2rem 0 1.25rem; }
+h1 em { color: var(--letter-accent); font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
+.letter-deck { max-width: 45ch; font-size: 1.125rem; line-height: 1.7; margin: 0; }
+.letter-content { font-size: 1.0625rem; line-height: 1.85; border-top: 1px solid var(--letter-border); padding-top: 1.5rem; }
+.letter-content p { margin: 0 0 1.35rem; }
+h2 { font-size: clamp(1.5rem, 3vw, 1.875rem); font-family: Georgia, 'Times New Roman', serif; font-weight: 400; color: var(--letter-heading); line-height: 1.3; letter-spacing: -.025em; margin: 2.5rem 0 1rem; }
+.letter-signature { border-top: 1px solid var(--letter-border); padding-top: 1.75rem; margin-top: 2rem; }
+.letter-signature strong { color: var(--letter-heading); font-weight: 500; }
+.letter-signature p span { font-size: .9375rem; color: var(--letter-muted); }
+.letter-email { display: block; width: fit-content; overflow-wrap: anywhere; max-width: 100%; }
+.letter-work { display: inline-block; font-size: .9375rem; margin-top: .5rem; color: var(--letter-muted); }
+@media (max-width: 480px) { .letter-byline { align-items: flex-start; flex-direction: column; } }
+@media print {
+    :root, html.light-mode { color-scheme: light; --letter-bg: #fff; --letter-heading: #111; --letter-text: #222; --letter-muted: #444; --letter-accent: #222; --letter-border: #ccc; }
+    .letter { width: 100%; padding: 0; }
+    .letter-nav { display: none; }
+    .letter-header { padding-top: 0; }
+    .letter-content { font-size: 11pt; }
+    h2 { break-after: avoid; }
+}
