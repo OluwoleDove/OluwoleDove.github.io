@@ -1923,7 +1923,7 @@ html:not(.deck-ready) #projects .project-content-new > * { opacity: 1; translate
 
 /* Content-sized containers center safely; tall sections scroll from their top. */
 body .deck > section.slide { background-color: var(--bg-color) !important; padding: 112px 0 48px; align-items: flex-start; }
-.deck > .slide > .container { flex-shrink: 0; margin: auto; width: 100%; max-width: 1280px; }
+.deck > .slide > .container { flex-shrink: 0; margin: auto; width: 100%; max-width: none; }
 .deck #about .container { text-align: left; }
 .deck #about .about-intro { margin: 0 0 2rem; }
 .deck #contact p { margin-inline: 0; }
@@ -2114,10 +2114,11 @@ html:not(.deck-ready) .count { display: none; }
 .deck .slide .section-title.editorial-title { font-family: inherit; font-style: normal; }
 .deck .slide .section-title::after { display: none; }
 
-/* Keep the approach portrait close to its copy inside a bounded composition. */
-.deck #about > .container { max-width: 1120px; }
-#about .approach-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(2rem, 4vw, 3rem); }
-#about .approach-visual { display: block; width: 100%; max-width: 360px; min-height: 0; aspect-ratio: auto; justify-self: start; margin: 0 0 2.5rem; }
+/* Full-width sections with a small, explicit gap between copy and portrait. */
+.deck #about > .container { max-width: none; }
+#about .approach-layout { grid-template-columns: minmax(0, 1fr) clamp(20rem, 30vw, 32rem); gap: clamp(1.25rem, 2vw, 2rem); }
+#about .about-intro { max-width: none; }
+#about .approach-visual { display: block; width: 100%; max-width: none; min-height: 0; aspect-ratio: auto; justify-self: start; margin: 0 0 2.5rem; }
 #about .approach-visual > img { position: relative; inset: auto; display: block; width: 100%; max-width: none; height: auto; aspect-ratio: .86; object-fit: cover; object-position: 50% 25%; border-radius: 2px; }
 #about .approach-visual::before { left: auto; right: -1rem; bottom: -2.7rem; margin: 0; font-size: 8rem; }
 #about .approach-visual::after { left: auto; right: 0; bottom: -3rem; margin: 0; font-size: .75rem; letter-spacing: .12em; }
@@ -2127,15 +2128,15 @@ html:not(.deck-ready) .count { display: none; }
 }
 
 /* Contact: a complete invitation, direct email and useful context. */
-#contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 2rem clamp(2rem, 4vw, 3rem); align-items: center; max-width: 1120px; }
+#contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) clamp(20rem, 30vw, 32rem); gap: 2rem clamp(1.25rem, 2vw, 2rem); align-items: center; max-width: none; }
 #contact .contact-eyebrow { font-size: .875rem; color: var(--text-medium); letter-spacing: .055em; margin: 0 0 1rem; }
 #contact .contact-title { font-size: clamp(3.5rem, 5.5vw, 5.5rem); margin-bottom: 1.5rem; }
 .contact-email { border-top: 1px solid var(--border-color); padding-top: 1rem; }
 .contact-label { display: block; font-size: .875rem; color: var(--text-medium); margin-bottom: .4rem; }
 .contact-email > a { display: inline-block; font-size: clamp(1rem, 1.65vw, 1.4rem); letter-spacing: -.025em; color: var(--text-white); border-bottom: 1px solid var(--primary-accent); padding-bottom: .2rem; overflow-wrap: anywhere; }
 .contact-email > a:hover { text-decoration: none; color: var(--primary-accent); }
-#contact .contact-email p { font-size: .9375rem; color: var(--text-medium); line-height: 1.7; max-width: 49ch; margin: .8rem 0 0; }
-#contact .contact-photo { justify-self: start; margin: 0; width: 100%; max-width: 350px; }
+#contact .contact-email p { font-size: .9375rem; color: var(--text-medium); line-height: 1.7; max-width: none; margin: .8rem 0 0; }
+#contact .contact-photo { justify-self: start; margin: 0; width: 100%; max-width: none; }
 #contact .contact-photo img { display: block; width: 100%; max-width: none; height: auto; aspect-ratio: .94; object-fit: cover; object-position: center 28%; border-radius: 2px; margin: 0; }
 .contact-photo figcaption { display: flex; flex-direction: column; gap: .1rem; margin-top: .9rem; font-size: .9375rem; color: var(--text-white); }
 .contact-photo figcaption span { color: var(--text-medium); font-size: .875rem; }
