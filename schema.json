@@ -19,7 +19,7 @@
       "@type": "ProfilePage",
       "@id": "https://oluwoledove.github.io/#profile",
       "url": "https://oluwoledove.github.io/",
-      "name": "Web & Product Developer in Port Harcourt | Oluwole Fasakin",
+      "name": "Web & Product Developer in Port Harcourt, Nigeria | Oluwole Fasakin",
       "dateModified": "2026-12-14",
       "mainEntity": {
         "@id": "https://oluwoledove.github.io/#person"
@@ -237,7 +237,7 @@
     {
       "@type": "OfferCatalog",
       "@id": "https://oluwoledove.github.io/#engineering-services",
-      "name": "Software and product services in Port Harcourt",
+      "name": "Software and product services in Port Harcourt, Nigeria",
       "itemListElement": [
         {
           "@type": "Offer",
