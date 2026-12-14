@@ -2143,6 +2143,13 @@ html:not(.deck-ready) .count { display: none; }
 .contact-details { grid-column: 1 / -1; display: grid; grid-template-columns: 1.2fr .8fr 1fr; gap: 2rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem; }
 .contact-details h3 { font-size: .875rem; font-weight: 500; color: var(--text-white); letter-spacing: .02em; margin-bottom: .75rem; }
 .contact-services { list-style: none; font-size: .9375rem; line-height: 1.9; color: var(--text-medium); }
+.services-page { max-width: 52rem; padding-block: clamp(2.5rem, 8vw, 6rem); }
+.services-page h1 { font-size: clamp(2.5rem, 7vw, 4rem); margin-top: 1rem; }
+.services-page h2 { font-size: clamp(1.5rem, 4vw, 2rem); }
+.services-page > header { margin-bottom: 2rem; }
+.services-section { border-top: 1px solid var(--border-color); padding: 1.5rem 0; }
+.services-section p:last-child { margin-bottom: 0; }
+.services-page a:not(.btn-primary) { color: var(--text-white); text-decoration: underline; text-underline-offset: 0.2em; }
 .contact-details .contact-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin: 0; max-width: 20ch; font-size: .9375rem; }
 #contact .contact-location p { font-size: .9375rem; color: var(--text-medium); margin: 0 0 .5rem; }
 #contact .clock { font-size: .875rem; letter-spacing: .04em; }

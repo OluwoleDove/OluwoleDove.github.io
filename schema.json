@@ -19,8 +19,8 @@
       "@type": "ProfilePage",
       "@id": "https://oluwoledove.github.io/#profile",
       "url": "https://oluwoledove.github.io/",
-      "name": "Oluwole Fasakin, Senior Software Engineer and Solutions Architect",
-      "dateModified": "2026-12-04",
+      "name": "Web & Product Developer in Port Harcourt | Oluwole Fasakin",
+      "dateModified": "2026-12-14",
       "mainEntity": {
         "@id": "https://oluwoledove.github.io/#person"
       },
@@ -28,7 +28,7 @@
         "@id": "https://oluwoledove.github.io/#website"
       },
       "inLanguage": "en",
-      "description": "Senior software engineer and solutions architect for remote teams in the US, Europe and Asia. Web applications, integrations and business automation.",
+      "description": "Oluwole Fasakin is a web and product developer in Port Harcourt, Nigeria. He also helps teams with agentic AI, workflow automation and business intelligence.",
       "primaryImageOfPage": {
         "@id": "https://oluwoledove.github.io/#portrait"
       },
@@ -49,8 +49,8 @@
         "Fash",
         "Oluwole Dove"
       ],
-      "jobTitle": "Senior Software Engineer and Solutions Architect",
-      "description": "Oluwole Fasakin (Fash) is a senior software engineer and solutions architect in Port Harcourt, Nigeria, with ten years of architecture, engineering and delivery. Available for remote projects with teams in the US, Europe and Asia.",
+      "jobTitle": "Web and Product Developer, Senior Software Engineer, and Solutions Architect",
+      "description": "Oluwole Fasakin is a web and product developer in Port Harcourt, Nigeria. He also helps teams with agentic AI, workflow automation and business intelligence.",
       "url": "https://oluwoledove.github.io/",
       "image": {
         "@id": "https://oluwoledove.github.io/#portrait"
@@ -59,7 +59,7 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Port Harcourt",
-        "addressRegion": "Rivers",
+        "addressRegion": "Rivers State",
         "addressCountry": "NG"
       },
       "alumniOf": {
@@ -74,6 +74,9 @@
         "https://twitter.com/oaf_sage"
       ],
       "knowsAbout": [
+        "Product development",
+        "Web development",
+        "Software development",
         "Software architecture",
         "Solutions architecture",
         "Role based access control",
@@ -90,7 +93,11 @@
         "Google Cloud",
         "Web application development",
         "Business process automation",
-        "API integrations"
+        "API integrations",
+        "Product strategy",
+        "Agentic AI",
+        "Business intelligence",
+        "Data visualization"
       ],
       "mainEntityOfPage": {
         "@id": "https://oluwoledove.github.io/#profile"
@@ -114,6 +121,20 @@
           "@type": "Offer",
           "itemOffered": {
             "@id": "https://oluwoledove.github.io/#business-integrations"
+          },
+          "url": "https://oluwoledove.github.io/#contact"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#agentic-ai"
+          },
+          "url": "https://oluwoledove.github.io/#contact"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#business-intelligence"
           },
           "url": "https://oluwoledove.github.io/#contact"
         }
@@ -216,7 +237,7 @@
     {
       "@type": "OfferCatalog",
       "@id": "https://oluwoledove.github.io/#engineering-services",
-      "name": "Remote software engineering and architecture services",
+      "name": "Software and product services in Port Harcourt",
       "itemListElement": [
         {
           "@type": "Offer",
@@ -235,8 +256,21 @@
           "itemOffered": {
             "@id": "https://oluwoledove.github.io/#business-integrations"
           }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#agentic-ai"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://oluwoledove.github.io/#business-intelligence"
+          }
         }
-      ]
+      ],
+      "url": "https://oluwoledove.github.io/services.html"
     },
     {
       "@type": "Service",
@@ -244,12 +278,20 @@
       "name": "Software architecture and technical direction",
       "serviceType": "Software architecture consulting",
       "description": "Architecture for reliable business software, including access control, transactional integrity and recovery.",
-      "url": "https://oluwoledove.github.io/#contact",
+      "url": "https://oluwoledove.github.io/services.html#software-architecture",
       "provider": {
         "@id": "https://oluwoledove.github.io/#person"
       },
       "areaServed": [
+        {
+          "@type": "City",
+          "name": "Port Harcourt"
+        },
         "Worldwide",
+        {
+          "@type": "Country",
+          "name": "Nigeria"
+        },
         {
           "@type": "Country",
           "name": "United States"
@@ -272,15 +314,23 @@
     {
       "@type": "Service",
       "@id": "https://oluwoledove.github.io/#product-engineering",
-      "name": "Product engineering and delivery",
-      "serviceType": "Custom web application development",
+      "name": "Web and product development",
+      "serviceType": "Web development and product development",
       "description": "Web application engineering and delivery, with selected work in forms, telepsychiatry platforms and gamified learning.",
-      "url": "https://oluwoledove.github.io/#contact",
+      "url": "https://oluwoledove.github.io/services.html#product-development",
       "provider": {
         "@id": "https://oluwoledove.github.io/#person"
       },
       "areaServed": [
+        {
+          "@type": "City",
+          "name": "Port Harcourt"
+        },
         "Worldwide",
+        {
+          "@type": "Country",
+          "name": "Nigeria"
+        },
         {
           "@type": "Country",
           "name": "United States"
@@ -303,15 +353,23 @@
     {
       "@type": "Service",
       "@id": "https://oluwoledove.github.io/#business-integrations",
-      "name": "Business automation and integrations",
+      "name": "Business automation and API integrations",
       "serviceType": "Business process automation and API integration",
       "description": "Software for complex business workflows, idempotent APIs and background job processing.",
-      "url": "https://oluwoledove.github.io/#contact",
+      "url": "https://oluwoledove.github.io/services.html#agentic-ai",
       "provider": {
         "@id": "https://oluwoledove.github.io/#person"
       },
       "areaServed": [
+        {
+          "@type": "City",
+          "name": "Port Harcourt"
+        },
         "Worldwide",
+        {
+          "@type": "Country",
+          "name": "Nigeria"
+        },
         {
           "@type": "Country",
           "name": "United States"
@@ -330,6 +388,38 @@
         "serviceUrl": "https://oluwoledove.github.io/#contact",
         "availableLanguage": "English"
       }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://oluwoledove.github.io/#agentic-ai",
+      "name": "Agentic AI and workflow automation",
+      "url": "https://oluwoledove.github.io/services.html#agentic-ai",
+      "provider": {
+        "@id": "https://oluwoledove.github.io/#person"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Port Harcourt"
+        },
+        "Worldwide"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://oluwoledove.github.io/#business-intelligence",
+      "name": "Business intelligence and reporting",
+      "url": "https://oluwoledove.github.io/services.html#business-intelligence",
+      "provider": {
+        "@id": "https://oluwoledove.github.io/#person"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Port Harcourt"
+        },
+        "Worldwide"
+      ]
     }
   ]
 }
